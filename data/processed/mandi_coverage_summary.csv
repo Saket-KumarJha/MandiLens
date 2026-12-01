@@ -1,0 +1,629 @@
+STATE,District Name,Market Name,Variety,Grade,observations,unique_reporting_dates,first_date,last_date,median_price,coverage_days,coverage_eligible
+Haryana,ambala,Ambala Cantt.,Other,FAQ,299,299,2023-06-09,2025-06-09,1000.0,731,True
+Haryana,ambala,Ambala City,Other,FAQ,8,8,2024-05-17,2025-03-31,525.0,318,False
+Haryana,ambala,Ambala City(Subji Mandi),Other,FAQ,268,268,2023-06-06,2025-06-06,712.5,731,True
+Haryana,ambala,Barara,Other,FAQ,475,475,2023-06-06,2025-05-06,900.0,700,True
+Haryana,ambala,Barara,Other,Non-FAQ,91,91,2025-02-10,2025-06-10,500.0,120,True
+Haryana,ambala,Mullana,Potato,FAQ,2,2,2023-12-26,2023-12-27,500.0,1,False
+Haryana,ambala,Naraingarh,Potato,FAQ,620,620,2023-06-06,2025-06-11,850.0,736,True
+Haryana,ambala,Shahzadpur,Desi,Non-FAQ,1,1,2025-02-11,2025-02-11,800.0,0,False
+Haryana,ambala,Shahzadpur,Local,FAQ,24,24,2024-05-17,2025-03-04,1000.0,291,False
+Haryana,ambala,Shahzadpur,Potato,FAQ,572,572,2023-06-06,2025-06-11,1000.0,736,True
+Haryana,ambala,Shahzadpur,Potato,Non-FAQ,1,1,2025-03-12,2025-03-12,1000.0,0,False
+Haryana,bhiwani,Bhiwani,Potato,FAQ,252,252,2023-06-06,2025-06-11,1000.0,736,True
+Haryana,bhiwani,Ch. Dadri,Other,FAQ,547,547,2023-06-06,2025-06-10,1250.0,735,True
+Haryana,bhiwani,Loharu,Other,FAQ,181,181,2024-06-15,2025-02-16,2200.0,246,True
+Haryana,faridabad,Ballabhgarh,Other,FAQ,614,614,2023-06-06,2025-06-10,1000.0,735,True
+Haryana,faridabad,Faridabad,Other,FAQ,31,31,2023-10-18,2025-01-18,1150.0,458,False
+Haryana,faridabad,"New Grain Market , Faridabad",Other,FAQ,223,223,2023-06-08,2024-11-27,1100.0,538,True
+Haryana,faridabad,"New Grain Market , Faridabad",Other,Non-FAQ,108,108,2025-01-20,2025-06-10,900.0,141,True
+Haryana,fatehabad,Bhuna,Potato,FAQ,88,88,2023-06-22,2023-10-10,1100.0,110,True
+Haryana,fatehabad,Dharsul,(Red Nanital),FAQ,174,174,2023-07-01,2024-09-10,800.0,437,True
+Haryana,fatehabad,Fatehabad,Other,FAQ,235,235,2023-06-11,2025-06-11,1000.0,731,True
+Haryana,fatehabad,Jakhal,Other,FAQ,576,576,2023-06-07,2025-06-10,1000.0,734,True
+Haryana,fatehabad,Ratia,Other,FAQ,614,614,2023-06-06,2025-06-10,900.0,735,True
+Haryana,fatehabad,Tohana,Potato,FAQ,99,99,2023-06-09,2025-02-27,900.0,629,True
+Haryana,fatehabad,Tohana(New Veg Market),Potato,FAQ,536,536,2023-06-14,2025-06-10,980.0,727,True
+Haryana,gurgaon,Farukh Nagar,Other,FAQ,562,562,2023-06-06,2025-06-10,1400.0,735,True
+Haryana,gurgaon,Farukh Nagar,Other,Non-FAQ,1,1,2025-01-26,2025-01-26,1000.0,0,False
+Haryana,gurgaon,Gurgaon,Other,FAQ,664,664,2023-06-06,2025-06-11,1200.0,736,True
+Haryana,gurgaon,Gurgaon,Other,Non-FAQ,43,43,2025-01-22,2025-06-03,900.0,132,True
+Haryana,gurgaon,Pataudi,Other,FAQ,380,380,2023-06-06,2025-05-21,1100.0,715,True
+Haryana,gurgaon,Pataudi,Other,Non-FAQ,40,40,2025-03-25,2025-06-10,950.0,77,False
+Haryana,gurgaon,Sohna,Potato,FAQ,643,643,2023-06-06,2025-06-10,1200.0,735,True
+Haryana,gurgaon,Sohna,Potato,Non-FAQ,1,1,2025-01-17,2025-01-17,1400.0,0,False
+Haryana,jind,Jind,Other,FAQ,490,490,2023-06-06,2025-06-09,1200.0,734,True
+Haryana,jind,Jind,Other,Non-FAQ,2,2,2025-01-29,2025-01-30,850.0,1,False
+Haryana,jind,Narwana,Other,FAQ,632,632,2023-06-06,2025-06-10,1000.0,735,True
+Haryana,jind,Safidon,Other,FAQ,389,389,2023-06-06,2025-01-28,1000.0,602,True
+Haryana,jind,Safidon,Other,Non-FAQ,102,102,2025-01-29,2025-06-10,800.0,132,True
+Haryana,kaithal,Cheeka,Other,FAQ,397,397,2023-06-09,2025-02-06,1250.0,608,True
+Haryana,kaithal,Cheeka,Other,Non-FAQ,124,124,2025-01-25,2025-06-11,650.0,137,True
+Haryana,kaithal,Dhand,Other,FAQ,658,658,2023-06-06,2025-06-10,1180.0,735,True
+Haryana,kaithal,Dhand,Other,Non-FAQ,2,2,2025-01-19,2025-01-20,1180.0,1,False
+Haryana,kaithal,Kaithal,(Red Nanital),FAQ,80,80,2023-06-06,2025-06-11,900.0,736,True
+Haryana,kaithal,Pundri,Other,FAQ,465,465,2023-07-13,2025-06-10,1150.0,698,True
+Haryana,kaithal,Pundri,Other,Non-FAQ,86,86,2025-01-17,2025-05-11,607.5,114,True
+Haryana,kaithal,Siwan,Other,FAQ,677,677,2023-06-06,2025-06-10,1200.0,735,True
+Haryana,kaithal,Siwan,Other,Non-FAQ,2,2,2025-01-17,2025-01-18,1300.0,1,False
+Haryana,karnal,Gharaunda,Other,FAQ,613,613,2023-06-06,2025-06-10,1500.0,735,True
+Haryana,karnal,Indri,Other,FAQ,203,203,2024-01-11,2025-06-10,1000.0,516,True
+Haryana,karnal,Indri,Other,Non-FAQ,31,31,2025-01-18,2025-04-01,500.0,73,False
+Haryana,karnal,"New Grain Market(main), Karnal",Other,FAQ,543,543,2023-06-06,2025-06-10,950.0,735,True
+Haryana,karnal,"New Grain Market(main), Karnal",Other,Non-FAQ,100,100,2025-02-01,2025-06-10,665.0,129,True
+Haryana,karnal,Tarori,Desi,FAQ,148,148,2023-06-06,2024-12-24,1100.0,567,True
+Haryana,karnal,Tarori,Other,FAQ,1,1,2025-01-23,2025-01-23,1500.0,0,False
+Haryana,karnal,Tarori,Other,Non-FAQ,45,45,2025-01-28,2025-04-12,800.0,74,False
+Haryana,kurukshetra,Babain,Local,FAQ,222,222,2023-11-15,2025-03-27,750.0,498,True
+Haryana,kurukshetra,Babain,Local,Non-FAQ,43,43,2025-01-29,2025-03-28,350.0,58,False
+Haryana,kurukshetra,Iamailabad,Other,FAQ,82,82,2023-06-19,2025-06-11,650.0,723,True
+Haryana,kurukshetra,Iamailabad,Other,Non-FAQ,1,1,2025-03-17,2025-03-17,650.0,0,False
+Haryana,kurukshetra,Ladwa,(Red Nanital),FAQ,1,1,2025-03-04,2025-03-04,750.0,0,False
+Haryana,kurukshetra,Ladwa,Local,FAQ,1,1,2024-07-14,2024-07-14,2000.0,0,False
+Haryana,kurukshetra,Ladwa,Local,Non-FAQ,2,2,2025-03-21,2025-03-26,750.0,5,False
+Haryana,kurukshetra,Ladwa,Other,FAQ,2,2,2023-12-30,2024-10-14,1425.0,289,False
+Haryana,kurukshetra,Ladwa,Other,Non-FAQ,2,2,2025-04-02,2025-04-30,775.0,28,False
+Haryana,kurukshetra,Ladwa,Potato,FAQ,516,516,2023-06-07,2025-05-02,1300.0,695,True
+Haryana,kurukshetra,Ladwa,Potato,Non-FAQ,90,90,2025-01-30,2025-06-11,800.0,132,True
+Haryana,kurukshetra,Pehowa,Other,FAQ,463,463,2023-06-07,2025-06-11,800.0,735,True
+Haryana,kurukshetra,Pehowa,Other,Non-FAQ,21,21,2025-01-24,2025-05-22,800.0,118,False
+Haryana,kurukshetra,Pipli,Badshah,FAQ,4,4,2023-12-28,2024-03-14,595.0,77,False
+Haryana,kurukshetra,Pipli,Other,FAQ,210,210,2023-11-09,2025-03-30,770.0,507,True
+Haryana,kurukshetra,Pipli,Other,Non-FAQ,60,60,2025-01-17,2025-03-30,350.0,72,False
+Haryana,kurukshetra,Shahabad,Potato,FAQ,505,505,2023-06-06,2025-03-20,1000.0,653,True
+Haryana,kurukshetra,Shahabad,Potato,Non-FAQ,115,115,2025-01-29,2025-06-11,500.0,133,True
+Haryana,kurukshetra,Thanesar,Potato,FAQ,531,531,2023-06-06,2025-03-24,1500.0,657,True
+Haryana,kurukshetra,Thanesar,Potato,Non-FAQ,66,66,2025-03-19,2025-06-10,1200.0,83,False
+Haryana,kurukshetra,Thanesar,Shimla,FAQ,8,8,2024-02-01,2024-10-19,1550.0,261,False
+Haryana,mewat,FerozpurZirkha(Nagina),Other,FAQ,108,108,2023-06-08,2025-05-28,1550.0,720,True
+Haryana,mewat,Nuh,Other,FAQ,374,374,2023-06-06,2024-12-21,900.0,564,True
+Haryana,mewat,Nuh,Other,Non-FAQ,117,117,2025-01-16,2025-06-10,1000.0,145,True
+Haryana,mewat,Punhana,Other,FAQ,598,598,2023-06-06,2025-06-10,1200.0,735,True
+Haryana,mewat,Tauru,Local,FAQ,3,3,2025-03-02,2025-05-19,1200.0,78,False
+Haryana,mewat,Tauru,Local,Non-FAQ,1,1,2025-02-13,2025-02-13,1000.0,0,False
+Haryana,mewat,Tauru,Other,FAQ,30,30,2024-03-05,2025-04-13,1000.0,404,False
+Haryana,mewat,Tauru,Other,Non-FAQ,2,2,2025-02-11,2025-02-18,1000.0,7,False
+Haryana,mewat,Tauru,Potato,FAQ,422,422,2023-06-06,2025-06-11,1100.0,736,True
+Haryana,mewat,Tauru,Potato,Non-FAQ,20,20,2025-01-19,2025-03-25,1000.0,65,False
+Haryana,palwal,Hassanpur,Potato,FAQ,112,112,2023-06-06,2025-03-19,900.0,652,True
+Haryana,palwal,Hassanpur,Potato,Non-FAQ,96,96,2025-01-29,2025-06-10,975.0,132,True
+Haryana,palwal,Hodal,Potato,FAQ,258,258,2023-06-07,2025-06-11,1200.0,735,True
+Haryana,palwal,Hodal,Potato,Non-FAQ,5,5,2025-03-22,2025-03-26,1000.0,4,False
+Haryana,palwal,Palwal,Potato,FAQ,346,346,2023-06-06,2025-06-04,1000.0,729,True
+Haryana,panchkula,Barwala,Other,FAQ,702,702,2023-06-06,2025-06-10,900.0,735,True
+Haryana,panchkula,"New Grain Market , Panchkula",Other,FAQ,379,379,2023-06-06,2025-06-10,2500.0,735,True
+Haryana,panchkula,Panchkul(Kalka),Other,FAQ,114,114,2023-06-07,2025-06-09,2500.0,733,True
+Haryana,panchkula,Raipur Rai,Other,FAQ,572,572,2023-06-06,2025-06-09,800.0,734,True
+Haryana,panchkula,Raipur Rai,Other,Non-FAQ,27,27,2025-02-19,2025-03-19,700.0,28,False
+Haryana,panipat,Madlauda,Other,FAQ,602,602,2023-06-06,2025-06-11,1200.0,736,True
+Haryana,panipat,Madlauda,Other,Non-FAQ,52,52,2025-01-31,2025-05-21,700.0,110,True
+Haryana,panipat,Panipat,Other,FAQ,611,611,2023-06-06,2025-06-10,900.0,735,True
+Haryana,panipat,Samalkha,Desi,FAQ,216,216,2023-06-13,2024-12-31,1100.0,567,True
+Haryana,panipat,Samalkha,Desi,Non-FAQ,5,5,2025-04-09,2025-05-22,1000.0,43,False
+Haryana,panipat,Samalkha,Other,FAQ,25,25,2023-06-19,2024-01-03,1000.0,198,False
+Haryana,rewari,Kosli,Other,FAQ,505,505,2023-06-06,2025-06-10,1200.0,735,True
+Haryana,rewari,Rewari,Other,FAQ,560,560,2023-06-06,2025-03-01,1500.0,634,True
+Haryana,rewari,Rewari,Other,Non-FAQ,88,88,2025-03-02,2025-06-10,1300.0,100,True
+Haryana,rohtak,Meham,(Red Nanital),FAQ,21,21,2023-06-19,2025-02-08,2000.0,600,False
+Haryana,rohtak,Meham,(Red Nanital),Non-FAQ,1,1,2025-01-17,2025-01-17,1000.0,0,False
+Haryana,rohtak,Meham,Other,FAQ,521,521,2023-06-06,2025-06-10,1000.0,735,True
+Haryana,rohtak,Rohtak,Other,FAQ,442,442,2023-06-06,2025-06-10,800.0,735,True
+Haryana,rohtak,Sampla,Other,FAQ,431,431,2023-06-06,2025-06-10,1200.0,735,True
+Haryana,sirsa,Dabwali,(Red Nanital),FAQ,1,1,2024-01-08,2024-01-08,600.0,0,False
+Haryana,sirsa,Dabwali,Other,FAQ,531,531,2023-06-07,2025-06-11,800.0,735,True
+Haryana,sirsa,Ellanabad,Potato,FAQ,103,103,2023-06-06,2025-06-11,800.0,736,True
+Haryana,sirsa,Rania,Other,FAQ,521,521,2023-08-09,2025-06-10,1450.0,671,True
+Haryana,sirsa,Rania(Jiwan nagar),Other,FAQ,42,42,2024-07-03,2024-09-10,1800.0,69,False
+Haryana,sirsa,Sirsa,Other,FAQ,651,651,2023-06-06,2025-06-11,850.0,736,True
+Haryana,sirsa,kalanwali,Other,FAQ,311,311,2023-06-06,2025-06-09,800.0,734,True
+Haryana,sirsa,kalanwali,Other,Non-FAQ,2,2,2025-01-17,2025-01-18,1000.0,1,False
+Haryana,sonipat,Ganaur,Other,Medium,1,1,2024-12-08,2024-12-08,2400.0,0,False
+Haryana,sonipat,Ganaur,Potato,FAQ,657,657,2023-06-06,2025-06-11,1800.0,736,True
+Haryana,sonipat,Ganaur,Potato,Non-FAQ,14,14,2025-01-17,2025-01-31,1100.0,14,False
+Haryana,sonipat,Gohana,Other,FAQ,561,561,2023-06-06,2025-04-01,1000.0,665,True
+Haryana,sonipat,Gohana,Other,Large,2,2,2023-12-02,2024-03-08,900.0,97,False
+Haryana,sonipat,Gohana,Other,Non-FAQ,55,55,2025-04-02,2025-06-10,1000.0,69,False
+Haryana,sonipat,Sonepat,Other,FAQ,589,589,2023-06-06,2025-06-11,1400.0,736,True
+Haryana,sonipat,Sonepat(Kharkhoda),Other,FAQ,406,406,2023-06-06,2025-06-10,1200.0,735,True
+Haryana,yamuna nagar,Chhachrauli,Other,FAQ,7,7,2023-08-03,2025-05-15,850.0,651,False
+Haryana,yamuna nagar,Chhachrauli,Potato,FAQ,616,616,2023-06-06,2025-06-10,1200.0,735,True
+Haryana,yamuna nagar,Jagadhri,Other,FAQ,566,566,2023-06-06,2025-06-10,1000.0,735,True
+Haryana,yamuna nagar,Jagadhri,Other,Non-FAQ,1,1,2025-05-08,2025-05-08,840.0,0,False
+Haryana,yamuna nagar,Mustafabad,Other,FAQ,513,513,2023-06-10,2025-06-05,1200.0,726,True
+Haryana,yamuna nagar,Radaur,Other,FAQ,588,588,2023-06-06,2025-06-11,1000.0,736,True
+Haryana,yamuna nagar,Sadhaura,Other,FAQ,4,4,2024-01-15,2025-02-17,950.0,399,False
+Haryana,yamuna nagar,Sadhaura,Other,Non-FAQ,1,1,2025-01-19,2025-01-19,1000.0,0,False
+Haryana,yamuna nagar,Sadhaura,Potato,FAQ,530,530,2023-06-06,2025-06-08,950.0,733,True
+Haryana,yamuna nagar,Yamuna Nagar,Other,FAQ,293,293,2023-06-13,2025-06-05,900.0,723,True
+Tamilnadu,coimbatore,Kurichi(Uzhavar Sandhai ),(Red Nanital),Local,56,56,2024-07-16,2024-09-29,4700.0,75,False
+Tamilnadu,coimbatore,Mettupalayam(Uzhavar Sandhai ),(Red Nanital),Local,323,323,2024-07-16,2025-06-11,5400.0,330,True
+Tamilnadu,coimbatore,Palladam,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,45.0,28,False
+Tamilnadu,coimbatore,Pollachi,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,65.0,28,False
+Tamilnadu,coimbatore,Pollachi(Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,5500.0,330,True
+Tamilnadu,coimbatore,RSPuram(Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,5400.0,330,True
+Tamilnadu,coimbatore,Singanallur(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,5600.0,330,True
+Tamilnadu,coimbatore,Sulur,(Red Nanital),Local,27,27,2024-06-18,2024-07-16,90.0,28,False
+Tamilnadu,coimbatore,Sulur(Uzhavar Sandhai ),(Red Nanital),Local,321,321,2024-07-16,2025-06-11,5500.0,330,True
+Tamilnadu,coimbatore,Sundarapuram(Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,5600.0,330,True
+Tamilnadu,coimbatore,Udumalpet,(Red Nanital),Local,353,353,2024-06-18,2025-06-11,6000.0,358,True
+Tamilnadu,coimbatore,Vadavalli(Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,5200.0,330,True
+Tamilnadu,cuddalore,Chidambaram,(Red Nanital),Local,19,19,2024-06-19,2024-07-15,50.0,26,False
+Tamilnadu,cuddalore,Chidambaram(Uzhavar Sandhai ),(Red Nanital),Local,220,220,2024-07-20,2025-06-09,5000.0,324,True
+Tamilnadu,cuddalore,Cuddalore,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,48.0,28,False
+Tamilnadu,cuddalore,Cuddalore(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,4800.0,330,True
+Tamilnadu,cuddalore,Panruti,(Red Nanital),Local,21,21,2024-06-18,2024-07-16,50.0,28,False
+Tamilnadu,cuddalore,Panruti(Uzhavar Sandhai ),(Red Nanital),Local,275,275,2024-07-16,2025-06-11,5000.0,330,True
+Tamilnadu,cuddalore,Viruthachalam(Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,5000.0,330,True
+Tamilnadu,dharmapuri,AJattihalli(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,4400.0,330,True
+Tamilnadu,dharmapuri,Arur,(Red Nanital),Local,7,7,2024-07-10,2024-07-16,4600.0,6,False
+Tamilnadu,dharmapuri,Dharampuri,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,46.0,28,False
+Tamilnadu,dharmapuri,Dharmapuri(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,4400.0,330,True
+Tamilnadu,dharmapuri,Harur(Uzhavar Sandhai ),(Red Nanital),Local,309,309,2024-07-16,2025-06-11,4500.0,330,True
+Tamilnadu,dharmapuri,Palacode(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,5000.0,330,True
+Tamilnadu,dharmapuri,Palakode,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,46.0,28,False
+Tamilnadu,dharmapuri,Pennagaram,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,44.0,28,False
+Tamilnadu,dharmapuri,Pennagaram(Uzhavar Sandhai ),(Red Nanital),Local,324,324,2024-07-16,2025-06-11,4500.0,330,True
+Tamilnadu,dindigul,Chinnalapatti(Uzhavar Sandhai ),(Red Nanital),Local,304,304,2024-07-16,2025-06-11,5000.0,330,True
+Tamilnadu,dindigul,Dindigul,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,50.0,28,False
+Tamilnadu,dindigul,Dindigul(Uzhavar Sandhai ),(Red Nanital),Local,324,324,2024-07-16,2025-06-11,5000.0,330,True
+Tamilnadu,dindigul,Palani,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,55.0,28,False
+Tamilnadu,dindigul,Palani(Uzhavar Sandhai ),(Red Nanital),Local,324,324,2024-07-16,2025-06-11,5000.0,330,True
+Tamilnadu,dindigul,Vedasanthur(Uzhavar Sandhai ),(Red Nanital),Local,312,312,2024-07-16,2025-06-11,5000.0,330,True
+Tamilnadu,erode,Dharapuram,(Red Nanital),Local,28,28,2024-06-18,2024-07-16,82.0,28,False
+Tamilnadu,erode,Gobichettipalayam,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,48.0,28,False
+Tamilnadu,erode,Gobichettipalayam(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,4800.0,330,True
+Tamilnadu,erode,Perundurai,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,48.0,28,False
+Tamilnadu,erode,Perundurai(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,4100.0,330,True
+Tamilnadu,erode,Sampath Nagar(Uzhavar Sandhai ),(Red Nanital),Local,321,321,2024-07-16,2025-06-11,4800.0,330,True
+Tamilnadu,erode,Sathiyamagalam(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,4500.0,330,True
+Tamilnadu,erode,Sathyamangalam,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,50.0,28,False
+Tamilnadu,erode,Thalavadi,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,45.0,28,False
+Tamilnadu,erode,Thalavadi(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,4400.0,330,True
+Tamilnadu,kancheepuram,Chengalpattu,(Red Nanital),Local,27,27,2024-06-18,2024-07-16,45.0,28,False
+Tamilnadu,kancheepuram,Kancheepuram(Uzhavar Sandhai ),(Red Nanital),Local,321,321,2024-07-16,2025-06-11,4500.0,330,True
+Tamilnadu,kancheepuram,Kanchipuram,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,50.0,28,False
+Tamilnadu,kancheepuram,Kundrathur(Uzhavar Sandhai ),(Red Nanital),Local,322,322,2024-07-16,2025-06-11,4000.0,330,True
+Tamilnadu,kancheepuram,Padappai(Uzhavar Sandhai ),(Red Nanital),Local,322,322,2024-07-16,2025-06-11,4500.0,330,True
+Tamilnadu,kancheepuram,Sunguvarchatram(Uzhavar Sandhai ),(Red Nanital),Local,118,118,2024-07-17,2025-06-11,3000.0,329,True
+Tamilnadu,karur,Karur,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,75.0,28,False
+Tamilnadu,karur,Karur(Uzhavar Sandhai ),(Red Nanital),Local,324,324,2024-07-16,2025-06-11,6000.0,330,True
+Tamilnadu,karur,Kulithalai(Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,4600.0,330,True
+Tamilnadu,karur,Velayuthampalayam(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,6000.0,330,True
+Tamilnadu,krishnagiri,Avallapalli(Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,4000.0,330,True
+Tamilnadu,krishnagiri,Denkanikottai,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,45.0,28,False
+Tamilnadu,krishnagiri,Denkanikottai(Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,4000.0,330,True
+Tamilnadu,krishnagiri,Hosur,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,45.0,28,False
+Tamilnadu,krishnagiri,Hosur(Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,4000.0,330,True
+Tamilnadu,krishnagiri,Kaveripattinam(Uzhavar Sandhai ),(Red Nanital),Local,324,324,2024-07-16,2025-06-11,5000.0,330,True
+Tamilnadu,krishnagiri,Krishnagiri,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,44.0,28,False
+Tamilnadu,krishnagiri,Krishnagiri(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,4000.0,330,True
+Tamilnadu,madurai,Anaiyur(Uzhavar Sandhai ),(Red Nanital),Local,322,322,2024-07-16,2025-06-11,5400.0,330,True
+Tamilnadu,madurai,Anna nagar(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,6000.0,330,True
+Tamilnadu,madurai,Chokkikulam(Uzhavar Sandhai ),(Red Nanital),Local,322,322,2024-07-16,2025-06-11,5500.0,330,True
+Tamilnadu,madurai,Palanganatham(Uzhavar Sandhai ),(Red Nanital),Local,323,323,2024-07-16,2025-06-11,5000.0,330,True
+Tamilnadu,nagapattinam,Mailaduthurai,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,50.0,28,False
+Tamilnadu,nagapattinam,Mayiladuthurai(Uzhavar Sandhai ),(Red Nanital),Local,324,324,2024-07-16,2025-06-11,4500.0,330,True
+Tamilnadu,nagapattinam,Nagapattinam,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,45.0,28,False
+Tamilnadu,nagapattinam,Nagapattinam(Uzhavar Sandhai ),(Red Nanital),Local,324,324,2024-07-16,2025-06-11,4800.0,330,True
+Tamilnadu,nagapattinam,Sirkali,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,50.0,28,False
+Tamilnadu,nagapattinam,Sirkali(Uzhavar Sandhai ),(Red Nanital),Local,323,323,2024-07-16,2025-06-11,4500.0,330,True
+Tamilnadu,namakkal,Kumarapalayam(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,5000.0,330,True
+Tamilnadu,namakkal,Mohanur(Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,4800.0,330,True
+Tamilnadu,namakkal,Namakkal,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,44.0,28,False
+Tamilnadu,namakkal,Namakkal(Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,4600.0,330,True
+Tamilnadu,namakkal,Paramathivelur(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,4500.0,330,True
+Tamilnadu,namakkal,Rasipuram,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,50.0,28,False
+Tamilnadu,namakkal,Rasipuram(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,5000.0,330,True
+Tamilnadu,namakkal,Tiruchengode,(Red Nanital),Local,354,354,2024-06-18,2025-06-11,4500.0,358,True
+Tamilnadu,perambalur,Perambalur(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,4600.0,330,True
+Tamilnadu,ramanathapuram,Paramakudi,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,60.0,28,False
+Tamilnadu,ramanathapuram,Paramakudi(Uzhavar Sandhai ),(Red Nanital),Local,324,324,2024-07-16,2025-06-11,6000.0,330,True
+Tamilnadu,ramanathapuram,Sivagangai,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,66.0,28,False
+Tamilnadu,salem,Ammapet(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,5000.0,330,True
+Tamilnadu,salem,Athur(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,5000.0,330,True
+Tamilnadu,salem,Attayampatti(Uzhavar Sandhai ),(Red Nanital),Local,322,322,2024-07-16,2025-06-11,4600.0,330,True
+Tamilnadu,salem,Attur,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,50.0,28,False
+Tamilnadu,salem,Edapadi (Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,5000.0,330,True
+Tamilnadu,salem,Edappadi,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,80.0,28,False
+Tamilnadu,salem,Elampillai(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,5000.0,330,True
+Tamilnadu,salem,Hasthampatti(Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,6500.0,330,True
+Tamilnadu,salem,Jalagandapuram(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,4800.0,330,True
+Tamilnadu,salem,Mettur(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,5000.0,330,True
+Tamilnadu,salem,Sooramangalam(Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,6500.0,330,True
+Tamilnadu,salem,Thammampati,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,50.0,28,False
+Tamilnadu,salem,Thammampatti (Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,5000.0,330,True
+Tamilnadu,salem,Thathakapatti(Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,6500.0,330,True
+Tamilnadu,sivaganga,Devakottai,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,68.0,28,False
+Tamilnadu,sivaganga,Devakottai (Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,5400.0,330,True
+Tamilnadu,sivaganga,Karaikudi,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,60.0,28,False
+Tamilnadu,sivaganga,Karaikudi(Uzhavar Sandhai ),(Red Nanital),Local,324,324,2024-07-16,2025-06-11,5500.0,330,True
+Tamilnadu,sivaganga,Singampunari(Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,5000.0,330,True
+Tamilnadu,sivaganga,Singampuneri,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,65.0,28,False
+Tamilnadu,sivaganga,Sivagangai (Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,5600.0,330,True
+Tamilnadu,sivaganga,Tirupatthur(Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,5500.0,330,True
+Tamilnadu,thanjavur,Kumbakonam,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,46.0,28,False
+Tamilnadu,thanjavur,Kumbakonam (Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,5000.0,330,True
+Tamilnadu,thanjavur,Papanasam,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,46.0,28,False
+Tamilnadu,thanjavur,Papanasam(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,5000.0,330,True
+Tamilnadu,thanjavur,Pattukottai,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,46.0,28,False
+Tamilnadu,thanjavur,Pattukottai(Uzhavar Sandhai ),(Red Nanital),Local,324,324,2024-07-16,2025-06-11,4600.0,330,True
+Tamilnadu,thanjavur,Thanjavur,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,44.0,28,False
+Tamilnadu,thanjavur,Thanjavur(Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,4600.0,330,True
+Tamilnadu,the nilgiris,Coonoor(Uzhavar Sandhai ),(Red Nanital),Local,323,323,2024-07-16,2025-06-11,5800.0,330,True
+Tamilnadu,the nilgiris,Gudalur(Uzhavar Sandhai ),(Red Nanital),Local,321,321,2024-07-16,2025-06-11,5500.0,330,True
+Tamilnadu,the nilgiris,Kothagiri(Uzhavar Sandhai ),(Red Nanital),Local,1,1,2024-12-31,2024-12-31,5800.0,0,False
+Tamilnadu,the nilgiris,Udhagamandalam(Uzhavar Sandhai ),(Red Nanital),Local,322,322,2024-07-16,2025-06-11,5500.0,330,True
+Tamilnadu,theni,Andipatti(Uzhavar Sandhai ),(Red Nanital),Local,324,324,2024-07-16,2025-06-11,4400.0,330,True
+Tamilnadu,theni,Bodinayakanur(Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,4400.0,330,True
+Tamilnadu,theni,Bodinayakkanur,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,45.0,28,False
+Tamilnadu,theni,Chinnamanur,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,44.0,28,False
+Tamilnadu,theni,Chinnamanur(Uzhavar Sandhai ),(Red Nanital),Local,322,322,2024-07-16,2025-06-11,4400.0,330,True
+Tamilnadu,theni,Cumbum,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,42.0,28,False
+Tamilnadu,theni,Devaram(Uzhavar Sandhai ),(Red Nanital),Local,323,323,2024-07-16,2025-06-11,4000.0,330,True
+Tamilnadu,theni,Kambam(Uzhavar Sandhai ),(Red Nanital),Local,324,324,2024-07-16,2025-06-11,3800.0,330,True
+Tamilnadu,theni,Periyakulam(Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,4000.0,330,True
+Tamilnadu,theni,Theni,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,44.0,28,False
+Tamilnadu,theni,Theni(Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,4500.0,330,True
+Tamilnadu,thiruchirappalli,Manachanallur(Uzhavar Sandhai ),(Red Nanital),Local,7,7,2025-04-07,2025-06-06,3600.0,60,False
+Tamilnadu,thiruchirappalli,Manapparai(Uzhavar Sandhai ),(Red Nanital),Local,5,5,2025-04-16,2025-06-05,3500.0,50,False
+Tamilnadu,thirunelveli,Kandiyaperi(Uzhavar Sandhai ),(Red Nanital),Local,1,1,2024-09-11,2024-09-11,4200.0,0,False
+Tamilnadu,thirunelveli,Melapalayam(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,4000.0,330,True
+Tamilnadu,thirunelveli,NGO Colony(Uzhavar Sandhai ),(Red Nanital),Local,321,321,2024-07-16,2025-06-11,4000.0,330,True
+Tamilnadu,thirunelveli,Palayamkottai(Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,4000.0,330,True
+Tamilnadu,thirunelveli,Thenkasi,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,48.0,28,False
+Tamilnadu,thiruvarur,Mannargudi,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,46.0,28,False
+Tamilnadu,thiruvarur,Mannargudi I(Uzhavar Sandhai ),(Red Nanital),Local,323,323,2024-07-16,2025-06-11,4800.0,330,True
+Tamilnadu,thiruvarur,Mannargudi II(Uzhavar Sandhai ),(Red Nanital),Local,323,323,2024-07-16,2025-06-11,4800.0,330,True
+Tamilnadu,thiruvarur,Mannarkudi,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,46.0,28,False
+Tamilnadu,thiruvarur,Muthupettai(Uzhavar Sandhai ),(Red Nanital),Local,322,322,2024-07-16,2025-06-11,4000.0,330,True
+Tamilnadu,thiruvarur,Thiruvarur,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,46.0,28,False
+Tamilnadu,thiruvarur,Tiruthuraipoondi,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,40.0,28,False
+Tamilnadu,thiruvarur,Tiruthuraipoondi(Uzhavar Sandhai ),(Red Nanital),Local,122,122,2024-07-16,2024-11-15,4000.0,122,True
+Tamilnadu,thiruvarur,Tiruvarur(Uzhavar Sandhai ),(Red Nanital),Local,321,321,2024-07-16,2025-06-11,4600.0,330,True
+Tamilnadu,vellore,Arcot,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,44.0,28,False
+Tamilnadu,vellore,Gudiyatham,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,45.0,28,False
+Tamilnadu,vellore,Gudiyatham(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,4500.0,330,True
+Tamilnadu,vellore,Kahithapattarai(Uzhavar Sandhai ),(Red Nanital),Local,323,323,2024-07-16,2025-06-11,3800.0,330,True
+Tamilnadu,vellore,Katpadi (Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,4000.0,330,True
+Tamilnadu,vellore,Katpadi(Uzhavar Santhai),(Red Nanital),Local,29,29,2024-06-18,2024-07-16,42.0,28,False
+Tamilnadu,vellore,Thirupathur,(Red Nanital),Local,353,353,2024-06-18,2025-06-11,4000.0,358,True
+Tamilnadu,vellore,Vaniyambadi,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,45.0,28,False
+Tamilnadu,vellore,Vellore,(Red Nanital),Local,354,354,2024-06-18,2025-06-11,3800.0,358,True
+Tamilnadu,villupuram,Gingee,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,50.0,28,False
+Tamilnadu,villupuram,Gingee(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,4000.0,330,True
+Tamilnadu,villupuram,Kallakurichi,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,50.0,28,False
+Tamilnadu,villupuram,Sangarapuram,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,50.0,28,False
+Tamilnadu,villupuram,Tindivanam,(Red Nanital),Local,351,351,2024-06-18,2025-06-11,3800.0,358,True
+Tamilnadu,villupuram,Ulundurpettai,(Red Nanital),Local,351,351,2024-06-18,2025-06-11,5000.0,358,True
+Tamilnadu,virudhunagar,Aruppukottai(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,4500.0,330,True
+Tamilnadu,virudhunagar,Kariyapatti(Uzhavar Sandhai ),(Red Nanital),Local,173,173,2024-07-16,2025-06-11,4000.0,330,True
+Tamilnadu,virudhunagar,Rajapalayam(Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,4400.0,330,True
+Tamilnadu,virudhunagar,Sathur,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,50.0,28,False
+Tamilnadu,virudhunagar,Sathur(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,5000.0,330,True
+Tamilnadu,virudhunagar,Sivakasi(Uzhavar Sandhai ),(Red Nanital),Local,326,326,2024-07-16,2025-06-11,5000.0,330,True
+Tamilnadu,virudhunagar,Srivilliputhur(Uzhavar Sandhai ),(Red Nanital),Local,324,324,2024-07-16,2025-06-11,5000.0,330,True
+Tamilnadu,virudhunagar,Thalavaipuram(Uzhavar Sandhai ),(Red Nanital),Local,323,323,2024-07-16,2025-06-11,4500.0,330,True
+Tamilnadu,virudhunagar,Virudhunagar,(Red Nanital),Local,29,29,2024-06-18,2024-07-16,56.0,28,False
+Tamilnadu,virudhunagar,Virudhunagar(Uzhavar Sandhai ),(Red Nanital),Local,325,325,2024-07-16,2025-06-11,5600.0,330,True
+Uttar Pradesh,agra,Achnera,Desi,FAQ,691,691,2023-07-05,2025-06-11,1150.0,707,True
+Uttar Pradesh,agra,Achnera,Desi,Non-FAQ,9,9,2025-01-31,2025-02-11,550.0,11,False
+Uttar Pradesh,agra,Agra,Desi,FAQ,661,661,2023-06-06,2025-06-11,1150.0,736,True
+Uttar Pradesh,agra,Fatehabad,Desi,FAQ,367,367,2023-06-06,2025-06-11,1450.0,736,True
+Uttar Pradesh,agra,Fatehpur Sikri,Local,FAQ,407,407,2023-06-06,2025-05-31,1525.0,725,True
+Uttar Pradesh,agra,Fatehpur Sikri,Local,Non-FAQ,4,4,2025-01-31,2025-03-16,650.0,44,False
+Uttar Pradesh,agra,Jagnair,Desi,FAQ,295,295,2023-06-06,2025-06-10,950.0,735,True
+Uttar Pradesh,agra,Khairagarh,Desi,FAQ,251,251,2023-06-14,2025-06-10,1250.0,727,True
+Uttar Pradesh,agra,Khairagarh,Desi,Non-FAQ,4,4,2025-02-15,2025-02-28,1050.0,13,False
+Uttar Pradesh,agra,Samsabad,F.A.Q.,FAQ,1,1,2025-02-20,2025-02-20,800.0,0,False
+Uttar Pradesh,agra,Samsabad,Potato,FAQ,629,629,2023-06-06,2025-06-10,900.0,735,True
+Uttar Pradesh,agra,Samsabad,Potato,Non-FAQ,21,21,2025-01-18,2025-02-17,800.0,30,False
+Uttar Pradesh,aligarh,Aligarh,Desi,FAQ,695,695,2023-06-06,2025-06-10,1120.0,735,True
+Uttar Pradesh,aligarh,Aligarh,Desi,Non-FAQ,2,2,2025-01-29,2025-01-30,1125.0,1,False
+Uttar Pradesh,aligarh,Atrauli,Desi,FAQ,597,597,2023-06-06,2025-06-11,950.0,736,True
+Uttar Pradesh,aligarh,Charra,Desi,FAQ,579,579,2023-06-06,2025-06-11,1100.0,736,True
+Uttar Pradesh,aligarh,Khair,Desi,FAQ,450,450,2023-06-06,2025-01-18,1130.0,592,True
+Uttar Pradesh,aligarh,Khair,Desi,Non-FAQ,120,120,2025-01-19,2025-06-11,1100.0,143,True
+Uttar Pradesh,ambedkarnagar,Akbarpur,Badshah,FAQ,6,6,2023-08-17,2024-09-14,1750.0,394,False
+Uttar Pradesh,ambedkarnagar,Akbarpur,Desi,FAQ,567,567,2023-06-06,2025-06-11,1220.0,736,True
+Uttar Pradesh,ambedkarnagar,Akbarpur,Desi,Non-FAQ,117,117,2025-01-30,2025-06-11,1050.0,132,True
+Uttar Pradesh,ambedkarnagar,Akbarpur,Potato,FAQ,106,106,2023-06-08,2025-06-08,1232.5,731,True
+Uttar Pradesh,ambedkarnagar,Akbarpur,Potato,Non-FAQ,8,8,2025-03-17,2025-06-08,905.0,83,False
+Uttar Pradesh,amethi,Jafarganj,Badshah,FAQ,637,637,2023-06-06,2025-06-06,1220.0,731,True
+Uttar Pradesh,amethi,Jafarganj,Badshah,Non-FAQ,72,72,2025-02-03,2025-06-06,1060.0,123,True
+Uttar Pradesh,amethi,Jafarganj,Chandermukhi,FAQ,1,1,2025-01-20,2025-01-20,1215.0,0,False
+Uttar Pradesh,amethi,Sultanpur,Badshah,FAQ,184,184,2023-06-06,2024-06-15,1165.0,375,True
+Uttar Pradesh,amethi,Sultanpur,Chandermukhi,FAQ,201,201,2023-11-27,2024-07-11,1440.0,227,True
+Uttar Pradesh,amethi,Sultanpur,Desi,FAQ,312,312,2024-07-12,2025-06-11,1467.5,334,True
+Uttar Pradesh,amethi,Sultanpur,Desi,Non-FAQ,131,131,2025-01-30,2025-06-11,1000.0,132,True
+Uttar Pradesh,amroha,Amroha,Kufri Megha,FAQ,676,676,2023-06-06,2025-06-11,1230.0,736,True
+Uttar Pradesh,amroha,Dhanaura,Desi,FAQ,333,333,2023-06-06,2025-01-16,900.0,590,True
+Uttar Pradesh,amroha,Dhanaura,Desi,Non-FAQ,89,89,2025-01-17,2025-06-09,800.0,143,True
+Uttar Pradesh,amroha,Dhanaura,F.A.Q.,FAQ,1,1,2024-04-19,2024-04-19,900.0,0,False
+Uttar Pradesh,amroha,Hasanpur,Badshah,FAQ,529,529,2023-06-06,2025-06-03,950.0,728,True
+Uttar Pradesh,amroha,Hasanpur,Badshah,Non-FAQ,115,115,2025-01-18,2025-06-11,750.0,144,True
+Uttar Pradesh,auraiya,Achalda,Badshah,FAQ,619,619,2023-06-06,2025-06-11,1230.0,736,True
+Uttar Pradesh,auraiya,Achalda,Badshah,Non-FAQ,1,1,2025-02-03,2025-02-03,850.0,0,False
+Uttar Pradesh,auraiya,Auraiya,Desi,FAQ,677,677,2023-06-06,2025-06-11,1255.0,736,True
+Uttar Pradesh,auraiya,Dibiapur,Desi,FAQ,312,312,2023-06-06,2025-01-21,900.0,595,True
+Uttar Pradesh,auraiya,Dibiapur,Desi,Non-FAQ,89,89,2025-01-18,2025-06-10,900.0,143,True
+Uttar Pradesh,azamgarh,Azamgarh,Desi,FAQ,616,616,2023-06-06,2025-06-11,1205.0,736,True
+Uttar Pradesh,azamgarh,Azamgarh,Desi,Non-FAQ,58,58,2025-02-01,2025-05-06,1137.5,94,True
+Uttar Pradesh,badaun,Babrala,Other,FAQ,29,29,2023-06-24,2025-04-16,1990.0,662,False
+Uttar Pradesh,badaun,Badayoun,Desi,FAQ,666,666,2023-06-06,2025-06-11,1230.0,736,True
+Uttar Pradesh,badaun,Badayoun,Desi,Non-FAQ,45,45,2025-04-24,2025-06-11,1050.0,48,False
+Uttar Pradesh,badaun,Bilsi,Local,FAQ,515,515,2023-06-06,2025-06-10,1130.0,735,True
+Uttar Pradesh,badaun,Bilsi,Local,Non-FAQ,43,43,2025-04-23,2025-06-10,1020.0,48,False
+Uttar Pradesh,badaun,Shahaswan,Potato,FAQ,474,474,2023-06-06,2025-04-07,1100.0,671,True
+Uttar Pradesh,badaun,Shahaswan,Potato,Non-FAQ,127,127,2025-01-18,2025-06-11,1000.0,144,True
+Uttar Pradesh,badaun,Ujhani,Desi,FAQ,3,3,2024-04-19,2025-03-08,1625.0,323,False
+Uttar Pradesh,badaun,Ujhani,Local,FAQ,506,506,2023-07-18,2025-06-11,1140.0,694,True
+Uttar Pradesh,badaun,Ujhani,Local,Non-FAQ,50,50,2025-04-07,2025-06-11,1020.0,65,False
+Uttar Pradesh,badaun,Visoli,Desi,FAQ,536,536,2023-06-06,2025-06-11,900.0,736,True
+Uttar Pradesh,badaun,Visoli,Desi,Non-FAQ,3,3,2025-01-24,2025-02-14,1600.0,21,False
+Uttar Pradesh,badaun,Visoli,Other,FAQ,3,3,2024-07-18,2024-08-30,2000.0,43,False
+Uttar Pradesh,badaun,Wazirganj,Desi,FAQ,671,671,2023-06-06,2025-06-11,1220.0,736,True
+Uttar Pradesh,badaun,Wazirganj,Desi,Non-FAQ,114,114,2025-01-19,2025-06-11,912.5,143,True
+Uttar Pradesh,badaun,Wazirganj,Other,FAQ,1,1,2024-07-23,2024-07-23,1850.0,0,False
+Uttar Pradesh,baghpat,Bagpat,Desi,FAQ,298,298,2023-06-10,2025-06-08,1200.0,729,True
+Uttar Pradesh,baghpat,Baraut,Chips,FAQ,352,352,2023-06-06,2024-07-04,1050.0,394,True
+Uttar Pradesh,baghpat,Baraut,Desi,FAQ,321,321,2024-07-05,2025-06-11,1850.0,341,True
+Uttar Pradesh,baghpat,Baraut,Desi,Non-FAQ,89,89,2025-02-05,2025-06-11,900.0,126,True
+Uttar Pradesh,baghpat,Khekda,Potato,FAQ,437,437,2023-06-06,2025-06-09,1200.0,734,True
+Uttar Pradesh,bahraich,Bahraich,Desi,FAQ,669,669,2023-06-06,2025-06-10,1230.0,735,True
+Uttar Pradesh,bahraich,Bahraich,Desi,Non-FAQ,35,35,2025-01-30,2025-03-10,900.0,39,False
+Uttar Pradesh,bahraich,Naanpara,Desi,FAQ,438,438,2023-06-06,2024-08-31,1200.0,452,True
+Uttar Pradesh,bahraich,Naanpara,Desi,Non-FAQ,4,4,2025-05-26,2025-06-09,1650.0,14,False
+Uttar Pradesh,bahraich,Naanpara,Potato,FAQ,111,111,2024-09-03,2025-06-11,1760.0,281,True
+Uttar Pradesh,ballia,Ballia,Potato,FAQ,608,608,2023-06-06,2025-06-11,1215.0,736,True
+Uttar Pradesh,ballia,Chitwadagaon,Badshah,FAQ,297,297,2024-03-05,2025-06-10,1710.0,462,True
+Uttar Pradesh,ballia,Chitwadagaon,Badshah,Non-FAQ,24,24,2025-01-17,2025-02-17,1155.0,31,False
+Uttar Pradesh,ballia,Chitwadagaon,Other,FAQ,183,183,2023-06-06,2024-03-04,990.0,272,True
+Uttar Pradesh,ballia,Rasda,Desi,FAQ,562,562,2023-06-06,2025-06-11,1200.0,736,True
+Uttar Pradesh,ballia,Rasda,Desi,Non-FAQ,5,5,2025-01-17,2025-02-04,1260.0,18,False
+Uttar Pradesh,ballia,Rasda,Other,FAQ,1,1,2024-06-11,2024-06-11,1740.0,0,False
+Uttar Pradesh,ballia,Vilthararoad,Desi,FAQ,254,254,2023-06-06,2025-01-16,1550.0,590,True
+Uttar Pradesh,ballia,Vilthararoad,Desi,Non-FAQ,57,57,2025-01-17,2025-06-06,1300.0,140,True
+Uttar Pradesh,balrampur,Balrampur,Desi,FAQ,438,438,2023-06-06,2025-06-11,1200.0,736,True
+Uttar Pradesh,balrampur,Balrampur,Desi,Non-FAQ,9,9,2025-01-31,2025-02-09,1080.0,9,False
+Uttar Pradesh,balrampur,Panchpedwa,Potato,FAQ,367,367,2023-10-30,2025-06-11,2200.0,590,True
+Uttar Pradesh,balrampur,Panchpedwa,Potato,Non-FAQ,6,6,2025-01-31,2025-02-09,2100.0,9,False
+Uttar Pradesh,balrampur,Tulsipur,Desi,FAQ,728,728,2023-06-06,2025-06-11,1220.0,736,True
+Uttar Pradesh,banda,Atarra,Desi,FAQ,615,615,2023-06-06,2025-05-29,1240.0,723,True
+Uttar Pradesh,banda,Atarra,Potato,FAQ,1,1,2023-09-09,2023-09-09,1200.0,0,False
+Uttar Pradesh,banda,Baberu,Desi,FAQ,70,70,2023-06-06,2024-01-04,1115.0,212,True
+Uttar Pradesh,banda,Banda,Desi,FAQ,655,655,2023-06-06,2025-06-11,1250.0,736,True
+Uttar Pradesh,barabanki,Barabanki,Desi,FAQ,628,628,2023-06-06,2025-06-11,1220.0,736,True
+Uttar Pradesh,barabanki,Barabanki,Desi,Non-FAQ,24,24,2025-02-01,2025-04-12,990.0,70,False
+Uttar Pradesh,barabanki,Safdarganj,Desi,FAQ,587,587,2023-06-06,2025-06-10,1220.0,735,True
+Uttar Pradesh,barabanki,Safdarganj,Desi,Non-FAQ,76,76,2025-02-03,2025-05-23,1050.0,109,True
+Uttar Pradesh,bareilly,Anwala,Desi,FAQ,410,410,2024-02-08,2025-06-11,1400.0,489,True
+Uttar Pradesh,bareilly,Anwala,Local,FAQ,215,215,2023-06-06,2024-02-07,900.0,246,True
+Uttar Pradesh,bareilly,Bahedi,Kufri Megha,FAQ,501,501,2023-06-06,2025-06-11,1005.0,736,True
+Uttar Pradesh,bareilly,Bahedi,Kufri Megha,Non-FAQ,7,7,2025-01-16,2025-01-31,1225.0,15,False
+Uttar Pradesh,bareilly,Bareilly,Desi,FAQ,254,254,2023-06-06,2024-02-26,970.0,265,True
+Uttar Pradesh,bareilly,Bareilly,Potato,FAQ,434,434,2024-02-27,2025-06-11,1610.0,470,True
+Uttar Pradesh,bareilly,Bareilly,Potato,Non-FAQ,118,118,2025-01-30,2025-06-11,950.0,132,True
+Uttar Pradesh,basti,Basti,Desi,FAQ,649,649,2023-06-06,2025-06-11,1210.0,736,True
+Uttar Pradesh,bijnor,Bijnaur,Desi,FAQ,656,656,2023-06-06,2025-06-11,1225.0,736,True
+Uttar Pradesh,bijnor,Chaandpur,Desi,FAQ,528,528,2023-06-06,2025-06-10,1100.0,735,True
+Uttar Pradesh,bijnor,Chaandpur,Desi,Non-FAQ,8,8,2025-01-20,2025-04-07,950.0,77,False
+Uttar Pradesh,bijnor,Kiratpur,Desi,FAQ,247,247,2023-06-23,2025-01-16,1050.0,573,True
+Uttar Pradesh,bijnor,Kiratpur,Desi,Non-FAQ,1,1,2025-01-18,2025-01-18,1050.0,0,False
+Uttar Pradesh,bijnor,Kiratpur,Potato,Non-FAQ,121,121,2025-01-19,2025-06-11,850.0,143,True
+Uttar Pradesh,bijnor,Nagina,Desi,FAQ,288,288,2023-06-09,2025-06-04,1300.0,726,True
+Uttar Pradesh,bijnor,Nagina,Desi,Non-FAQ,1,1,2025-03-03,2025-03-03,900.0,0,False
+Uttar Pradesh,bijnor,Nagina,Other,FAQ,9,9,2024-11-20,2025-06-02,1200.0,194,False
+Uttar Pradesh,bijnor,Najibabad,Desi,FAQ,288,288,2023-10-28,2025-06-11,1000.0,592,True
+Uttar Pradesh,bulandshahar,Anoop Shahar,F.A.Q.,FAQ,676,676,2023-06-06,2025-06-10,1000.0,735,True
+Uttar Pradesh,bulandshahar,Buland Shahr,Chips,FAQ,1,1,2024-11-25,2024-11-25,2180.0,0,False
+Uttar Pradesh,bulandshahar,Buland Shahr,Desi,FAQ,6,6,2023-07-15,2024-12-13,1127.5,517,False
+Uttar Pradesh,bulandshahar,Buland Shahr,F.A.Q.,FAQ,578,578,2023-06-06,2025-06-11,1230.0,736,True
+Uttar Pradesh,bulandshahar,Buland Shahr,Potato,FAQ,1,1,2025-04-07,2025-04-07,1125.0,0,False
+Uttar Pradesh,bulandshahar,Divai,F.A.Q.,FAQ,297,297,2023-06-06,2025-06-11,900.0,736,True
+Uttar Pradesh,bulandshahar,Divai,Other,FAQ,1,1,2024-04-16,2024-04-16,900.0,0,False
+Uttar Pradesh,bulandshahar,Gulavati,Desi,FAQ,492,492,2024-01-27,2025-06-11,1150.0,501,True
+Uttar Pradesh,bulandshahar,Gulavati,Other,FAQ,236,236,2023-06-06,2024-01-28,800.0,236,True
+Uttar Pradesh,bulandshahar,Jahangirabad,Desi,FAQ,612,612,2023-06-06,2025-06-11,1217.5,736,True
+Uttar Pradesh,bulandshahar,Khurja,Chips,Non-FAQ,3,3,2025-01-17,2025-01-25,1300.0,8,False
+Uttar Pradesh,bulandshahar,Khurja,Desi,FAQ,514,514,2023-06-24,2025-06-11,1207.5,718,True
+Uttar Pradesh,bulandshahar,Khurja,Desi,Non-FAQ,7,7,2025-01-24,2025-04-30,900.0,96,False
+Uttar Pradesh,bulandshahar,Khurja,Local,FAQ,3,3,2024-01-16,2024-01-23,700.0,7,False
+Uttar Pradesh,bulandshahar,Khurja,Other,FAQ,2,2,2024-01-13,2024-01-15,715.0,2,False
+Uttar Pradesh,bulandshahar,Sikanderabad,Potato,FAQ,424,424,2023-06-19,2025-06-11,1075.0,723,True
+Uttar Pradesh,bulandshahar,Sikanderabad,Potato,Non-FAQ,1,1,2025-05-16,2025-05-16,950.0,0,False
+Uttar Pradesh,bulandshahar,Sikarpur,Potato,FAQ,589,589,2023-06-06,2025-06-11,950.0,736,True
+Uttar Pradesh,bulandshahar,Siyana,Desi,FAQ,547,547,2023-06-06,2025-06-11,1000.0,736,True
+Uttar Pradesh,chandauli,Chandoli,Badshah,FAQ,311,311,2024-07-05,2025-06-11,1780.0,341,True
+Uttar Pradesh,chandauli,Chandoli,Badshah,Non-FAQ,3,3,2025-01-18,2025-03-23,1290.0,64,False
+Uttar Pradesh,chandauli,Chandoli,Desi,FAQ,303,303,2023-06-06,2024-07-08,1090.0,398,True
+Uttar Pradesh,deoria,Barhaj,Desi,FAQ,49,49,2023-06-06,2024-01-06,980.0,214,True
+Uttar Pradesh,deoria,Devariya,Potato,FAQ,526,526,2023-06-06,2025-06-11,1210.0,736,True
+Uttar Pradesh,deoria,Devariya,Potato,Non-FAQ,8,8,2025-01-17,2025-01-30,1300.0,13,False
+Uttar Pradesh,etah,Awagarh,Desi,FAQ,347,347,2023-06-06,2025-06-09,1000.0,734,True
+Uttar Pradesh,etah,Etah,Desi,FAQ,675,675,2023-06-06,2025-06-11,1090.0,736,True
+Uttar Pradesh,etawah,Bharthna,Desi,FAQ,647,647,2023-06-06,2025-06-10,1280.0,735,True
+Uttar Pradesh,etawah,Etawah,Desi,FAQ,682,682,2023-06-06,2025-06-10,1300.0,735,True
+Uttar Pradesh,etawah,Jasvantnagar,Potato,FAQ,623,623,2023-06-06,2025-06-11,1300.0,736,True
+Uttar Pradesh,etawah,Jasvantnagar,Potato,Non-FAQ,9,9,2025-01-20,2025-01-30,1100.0,10,False
+Uttar Pradesh,fatehpur,Bindki,Potato,FAQ,635,635,2023-06-06,2025-06-11,1130.0,736,True
+Uttar Pradesh,fatehpur,Bindki,Potato,Non-FAQ,1,1,2025-03-04,2025-03-04,1130.0,0,False
+Uttar Pradesh,fatehpur,Fatehpur,Desi,FAQ,659,659,2023-06-06,2025-06-10,1110.0,735,True
+Uttar Pradesh,fatehpur,Fatehpur,Local,FAQ,15,15,2023-06-09,2025-06-11,1765.0,733,False
+Uttar Pradesh,fatehpur,Fatehpur,Potato,FAQ,1,1,2025-01-17,2025-01-17,1240.0,0,False
+Uttar Pradesh,fatehpur,Jahanabad,F.A.Q.,FAQ,200,200,2024-02-01,2025-05-21,1005.0,475,True
+Uttar Pradesh,fatehpur,Jahanabad,Local,FAQ,59,59,2023-06-06,2023-09-02,900.0,88,False
+Uttar Pradesh,fatehpur,Jahanabad,Potato,FAQ,18,18,2025-05-23,2025-06-11,1010.0,19,False
+Uttar Pradesh,fatehpur,Khaga,Desi,FAQ,638,638,2023-06-06,2025-06-11,1100.0,736,True
+Uttar Pradesh,fatehpur,Kishunpur,Potato,FAQ,1,1,2024-04-12,2024-04-12,1540.0,0,False
+Uttar Pradesh,firozabad,Firozabad,Desi,FAQ,159,159,2023-06-07,2023-12-04,905.0,180,True
+Uttar Pradesh,firozabad,Firozabad,Potato,FAQ,517,517,2023-12-05,2025-06-11,1450.0,554,True
+Uttar Pradesh,firozabad,Shikohabad,F.A.Q.,Medium,1,1,2024-04-04,2024-04-04,1150.0,0,False
+Uttar Pradesh,firozabad,Shikohabad,Local,FAQ,44,44,2023-06-06,2023-07-26,750.0,50,False
+Uttar Pradesh,firozabad,Shikohabad,Potato,FAQ,219,219,2023-07-28,2024-09-16,960.0,416,True
+Uttar Pradesh,firozabad,Sirsaganj,Local,FAQ,25,25,2023-06-06,2023-07-05,840.0,29,False
+Uttar Pradesh,firozabad,Sirsaganj,Potato,FAQ,362,362,2023-07-25,2025-06-09,900.0,685,True
+Uttar Pradesh,firozabad,Tundla,Desi,FAQ,7,7,2023-07-31,2025-01-01,1650.0,520,False
+Uttar Pradesh,firozabad,Tundla,Desi,Non-FAQ,2,2,2025-01-20,2025-02-20,1085.0,31,False
+Uttar Pradesh,firozabad,Tundla,Local,FAQ,522,522,2023-06-06,2025-06-10,1140.0,735,True
+Uttar Pradesh,ghaziabad,Ghaziabad,Desi,FAQ,682,682,2023-06-06,2025-06-10,1300.0,735,True
+Uttar Pradesh,ghaziabad,Ghaziabad,Desi,Non-FAQ,114,114,2025-01-31,2025-06-10,850.0,130,True
+Uttar Pradesh,ghaziabad,Hapur,Desi,FAQ,614,614,2023-06-06,2025-06-11,1200.0,736,True
+Uttar Pradesh,ghaziabad,Hapur,Desi,Non-FAQ,44,44,2025-01-17,2025-05-16,900.0,119,True
+Uttar Pradesh,ghaziabad,Muradnagar,Desi,FAQ,73,73,2025-02-14,2025-06-11,730.0,117,True
+Uttar Pradesh,ghaziabad,Muradnagar,Desi,Non-FAQ,1,1,2025-05-30,2025-05-30,850.0,0,False
+Uttar Pradesh,ghaziabad,Muradnagar,F.A.Q.,FAQ,18,18,2023-06-30,2025-03-28,1375.0,637,False
+Uttar Pradesh,ghaziabad,Muradnagar,Potato,FAQ,4,4,2024-01-26,2025-04-25,1030.0,455,False
+Uttar Pradesh,ghaziabad,Muradnagar,Potato,Non-FAQ,1,1,2025-02-28,2025-02-28,710.0,0,False
+Uttar Pradesh,ghaziabad,Noida,(Red Nanital),FAQ,165,165,2023-07-06,2024-08-17,1150.0,408,True
+Uttar Pradesh,ghaziabad,Noida,Desi,FAQ,623,623,2023-06-06,2025-06-11,1200.0,736,True
+Uttar Pradesh,ghaziabad,Noida,Desi,Non-FAQ,37,37,2025-02-01,2025-06-10,600.0,129,False
+Uttar Pradesh,ghazipur,Gazipur,Desi,FAQ,544,544,2023-06-06,2025-06-11,1187.5,736,True
+Uttar Pradesh,ghazipur,Gazipur,Desi,Non-FAQ,2,2,2025-01-22,2025-01-24,1242.5,2,False
+Uttar Pradesh,ghazipur,Jangipura,Desi,FAQ,30,30,2023-06-07,2025-02-28,955.0,632,False
+Uttar Pradesh,ghazipur,Yusufpur,Potato,FAQ,10,10,2024-03-19,2024-05-09,1000.0,51,False
+Uttar Pradesh,gonda,Gonda,Chandermukhi,FAQ,547,547,2023-06-06,2025-01-16,1450.0,590,True
+Uttar Pradesh,gonda,Gonda,F.A.Q.,FAQ,59,59,2025-01-17,2025-03-19,1150.0,61,False
+Uttar Pradesh,gonda,Gonda,Potato,FAQ,81,81,2025-03-20,2025-06-11,1200.0,83,False
+Uttar Pradesh,gonda,Karnailganj,Desi,FAQ,13,13,2023-11-24,2025-05-30,1780.0,553,False
+Uttar Pradesh,gonda,Karnailganj,Potato,FAQ,39,39,2023-10-16,2025-04-25,1100.0,557,False
+Uttar Pradesh,gonda,Karnailganj,Potato,Non-FAQ,3,3,2025-01-31,2025-05-17,1050.0,106,False
+Uttar Pradesh,gonda,Nawabganj,Desi,FAQ,712,712,2023-06-06,2025-06-10,1212.5,735,True
+Uttar Pradesh,gonda,Nawabganj,Desi,Non-FAQ,41,41,2025-01-17,2025-03-11,1040.0,53,False
+Uttar Pradesh,gorakhpur,Chorichora,Red,FAQ,225,225,2023-06-06,2025-01-16,1240.0,590,True
+Uttar Pradesh,gorakhpur,Chorichora,Red,Non-FAQ,34,34,2025-02-24,2025-06-11,1850.0,107,False
+Uttar Pradesh,gorakhpur,Gorakhpur,Red,FAQ,573,573,2023-06-08,2025-06-11,1250.0,734,True
+Uttar Pradesh,gorakhpur,Gorakhpur,Red,Non-FAQ,1,1,2025-02-21,2025-02-21,1000.0,0,False
+Uttar Pradesh,gorakhpur,Sehjanwa,Potato,FAQ,462,462,2023-06-07,2025-06-10,1800.0,734,True
+Uttar Pradesh,hardoi,Hardoi,Kufri Megha,FAQ,683,683,2023-06-06,2025-06-11,1230.0,736,True
+Uttar Pradesh,hardoi,Madhoganj,Badshah,FAQ,707,707,2023-06-06,2025-06-10,1215.0,735,True
+Uttar Pradesh,hardoi,Sandi,Badshah,FAQ,72,72,2025-03-28,2025-06-11,1240.0,75,False
+Uttar Pradesh,hardoi,Sandi,Local,FAQ,519,519,2023-08-22,2025-03-27,1415.0,583,True
+Uttar Pradesh,hardoi,Sandila,Badshah,FAQ,706,706,2023-06-06,2025-06-11,1227.5,736,True
+Uttar Pradesh,hardoi,Shahabad(New Mandi),Potato,FAQ,409,409,2023-06-10,2025-06-08,1180.0,729,True
+Uttar Pradesh,jaunpur,Jaunpur,Badshah,FAQ,566,566,2023-06-06,2025-06-11,1240.0,736,True
+Uttar Pradesh,jaunpur,Jaunpur,Badshah,Non-FAQ,31,31,2025-01-30,2025-06-11,1075.0,132,False
+Uttar Pradesh,jaunpur,Mugrabaadshahpur,Badshah,FAQ,630,630,2023-06-06,2025-06-11,1227.5,736,True
+Uttar Pradesh,jaunpur,Mugrabaadshahpur,Badshah,Non-FAQ,14,14,2025-02-03,2025-02-19,950.0,16,False
+Uttar Pradesh,jaunpur,Shahganj,Badshah,FAQ,599,599,2023-06-06,2025-06-11,1220.0,736,True
+Uttar Pradesh,jaunpur,Shahganj,Badshah,Non-FAQ,20,20,2025-02-01,2025-03-05,955.0,32,False
+Uttar Pradesh,jhansi,Chirgaon,Desi,FAQ,615,615,2023-06-06,2025-06-11,1310.0,736,True
+Uttar Pradesh,jhansi,Chirgaon,Desi,Non-FAQ,2,2,2025-01-19,2025-01-21,1320.0,2,False
+Uttar Pradesh,jhansi,Gurusarai,Desi,FAQ,658,658,2023-06-06,2025-06-11,1300.0,736,True
+Uttar Pradesh,jhansi,Gurusarai,Desi,Non-FAQ,1,1,2025-02-05,2025-02-05,850.0,0,False
+Uttar Pradesh,jhansi,Jhansi,Desi,FAQ,606,606,2023-06-06,2025-06-11,1290.0,736,True
+Uttar Pradesh,jhansi,Jhansi,Desi,Non-FAQ,3,3,2025-01-17,2025-01-20,1320.0,3,False
+Uttar Pradesh,jhansi,Jhansi,Local,FAQ,2,2,2023-09-12,2024-01-16,1060.0,126,False
+Uttar Pradesh,jhansi,Mauranipur,Desi,FAQ,640,640,2023-06-06,2025-06-11,1280.0,736,True
+Uttar Pradesh,jhansi,Mauranipur,Desi,Non-FAQ,2,2,2025-02-06,2025-02-08,1175.0,2,False
+Uttar Pradesh,jhansi,Moth,Desi,FAQ,580,580,2023-06-06,2025-06-11,1300.0,736,True
+Uttar Pradesh,jhansi,Moth,Potato,FAQ,64,64,2023-08-30,2025-03-21,1220.0,569,True
+Uttar Pradesh,jhansi,Moth,Potato,Non-FAQ,12,12,2025-03-01,2025-03-18,785.0,17,False
+Uttar Pradesh,kaushambi,Bharwari,Desi,FAQ,532,532,2023-06-06,2025-06-06,1105.0,731,True
+Uttar Pradesh,kaushambi,Manjhanpur,Desi,FAQ,347,347,2024-05-25,2025-06-11,1910.0,382,True
+Uttar Pradesh,kushinagar,Tamkuhi road,Potato,FAQ,230,230,2023-06-30,2025-06-11,1717.5,712,True
+Uttar Pradesh,kushinagar,Tamkuhi road,Potato,Non-FAQ,2,2,2025-02-22,2025-02-24,1700.0,2,False
+Uttar Pradesh,lalitpur,Lalitpur,Local,FAQ,634,634,2023-06-06,2025-06-11,1280.0,736,True
+Uttar Pradesh,lalitpur,Lalitpur,Local,Non-FAQ,2,2,2025-02-05,2025-02-06,890.0,1,False
+Uttar Pradesh,lucknow,Banthara,Potato,FAQ,1,1,2024-03-22,2024-03-22,1250.0,0,False
+Uttar Pradesh,lucknow,Lucknow,Desi,FAQ,684,684,2023-06-06,2025-06-11,1220.0,736,True
+Uttar Pradesh,lucknow,Lucknow,Desi,Non-FAQ,9,9,2025-01-30,2025-02-10,950.0,11,False
+Uttar Pradesh,maharajganj,Anandnagar,Red,FAQ,540,540,2023-06-06,2025-06-11,1300.0,736,True
+Uttar Pradesh,maharajganj,Gadaura,Red,FAQ,581,581,2023-06-06,2025-06-11,1250.0,736,True
+Uttar Pradesh,maharajganj,Nautnava,Desi,FAQ,537,537,2023-06-06,2025-06-11,1100.0,736,True
+Uttar Pradesh,maharajganj,Nautnava,Potato,FAQ,8,8,2024-07-13,2025-01-06,2397.5,177,False
+Uttar Pradesh,maharajganj,Partaval,Desi,FAQ,550,550,2023-06-06,2025-06-11,1225.0,736,True
+Uttar Pradesh,mahoba,Mahoba,Desi,FAQ,538,538,2023-08-01,2025-06-09,1280.0,678,True
+Uttar Pradesh,mahoba,Mahoba,Desi,Non-FAQ,11,11,2025-01-18,2025-05-03,1230.0,105,False
+Uttar Pradesh,mahoba,Mahoba,Local,FAQ,110,110,2023-06-06,2024-05-19,1220.0,348,True
+Uttar Pradesh,mainpuri,Bewar,Local,FAQ,602,602,2023-06-06,2025-06-11,920.0,736,True
+Uttar Pradesh,mainpuri,Ghiraur,Local,FAQ,589,589,2023-06-06,2025-06-11,1110.0,736,True
+Uttar Pradesh,mainpuri,Ghiraur,Local,Non-FAQ,8,8,2025-01-21,2025-01-29,1165.0,8,False
+Uttar Pradesh,mainpuri,Mainpuri,Local,FAQ,627,627,2023-06-06,2025-06-11,1135.0,736,True
+Uttar Pradesh,mathura,Kosikalan,Desi,FAQ,508,508,2023-06-09,2025-06-11,1200.0,733,True
+Uttar Pradesh,mathura,Mathura,Desi,FAQ,591,591,2023-06-06,2025-06-10,1160.0,735,True
+Uttar Pradesh,meerut,Mawana,Desi,FAQ,55,55,2023-06-30,2025-06-11,1200.0,712,True
+Uttar Pradesh,meerut,Mawana,Desi,Non-FAQ,1,1,2025-02-04,2025-02-04,1070.0,0,False
+Uttar Pradesh,meerut,Meerut,Desi,FAQ,556,556,2023-06-06,2025-06-10,1200.0,735,True
+Uttar Pradesh,meerut,Meerut,Desi,Non-FAQ,21,21,2025-01-18,2025-02-28,1130.0,41,False
+Uttar Pradesh,meerut,Meerut,Other,FAQ,1,1,2023-09-22,2023-09-22,1030.0,0,False
+Uttar Pradesh,meerut,Parikshitgarh,Local,FAQ,4,4,2025-05-30,2025-06-06,1100.0,7,False
+Uttar Pradesh,meerut,Sardhana,Desi,FAQ,105,105,2023-06-06,2025-06-11,1250.0,736,True
+Uttar Pradesh,meerut,Sardhana,Desi,Non-FAQ,21,21,2025-02-01,2025-06-11,850.0,130,False
+Uttar Pradesh,mirzapur,Ahirora,Badshah,FAQ,486,486,2023-06-06,2025-01-15,1415.0,589,True
+Uttar Pradesh,mirzapur,Ahirora,Badshah,Non-FAQ,100,100,2025-01-17,2025-06-09,1100.0,143,True
+Uttar Pradesh,mirzapur,Mirzapur,Desi,FAQ,652,652,2023-06-06,2025-06-11,1200.0,736,True
+Uttar Pradesh,mirzapur,Mirzapur,Desi,Non-FAQ,85,85,2025-02-04,2025-06-09,1035.0,125,True
+Uttar Pradesh,muzaffarnagar,Khatauli,Desi,FAQ,73,73,2023-06-08,2025-04-29,1400.0,691,True
+Uttar Pradesh,muzaffarnagar,Khatauli,Desi,Non-FAQ,1,1,2025-01-28,2025-01-28,1500.0,0,False
+Uttar Pradesh,muzaffarnagar,Muzzafarnagar,Desi,FAQ,695,695,2023-06-06,2025-06-11,1220.0,736,True
+Uttar Pradesh,muzaffarnagar,Muzzafarnagar,Desi,Non-FAQ,121,121,2025-01-29,2025-06-11,800.0,133,True
+Uttar Pradesh,muzaffarnagar,Shahpur,Desi,FAQ,108,108,2023-07-31,2025-06-03,1000.0,673,True
+Uttar Pradesh,muzaffarnagar,Shahpur,Desi,Non-FAQ,11,11,2025-01-18,2025-04-03,835.0,75,False
+Uttar Pradesh,pratapgarh,Pratapgarh,Desi,FAQ,688,688,2023-06-06,2025-06-11,1200.0,736,True
+Uttar Pradesh,prayagraj,Ajuha,Desi,FAQ,728,728,2023-06-06,2025-06-11,1135.0,736,True
+Uttar Pradesh,prayagraj,Allahabad,Badshah,FAQ,2,2,2025-05-26,2025-06-10,1247.5,15,False
+Uttar Pradesh,prayagraj,Allahabad,Badshah,Non-FAQ,1,1,2025-06-06,2025-06-06,1245.0,0,False
+Uttar Pradesh,prayagraj,Allahabad,Chandermukhi,FAQ,274,274,2024-07-05,2025-06-11,1790.0,341,True
+Uttar Pradesh,prayagraj,Allahabad,Desi,FAQ,271,271,2023-06-06,2024-07-04,1015.0,394,True
+Uttar Pradesh,prayagraj,Jasra,Desi,FAQ,343,343,2023-06-06,2025-06-05,1075.0,730,True
+Uttar Pradesh,prayagraj,Jasra,Red,FAQ,1,1,2023-07-20,2023-07-20,1110.0,0,False
+Uttar Pradesh,prayagraj,Lediyari,Desi,FAQ,1,1,2025-04-25,2025-04-25,1030.0,0,False
+Uttar Pradesh,prayagraj,Sirsa,Desi,FAQ,157,157,2023-06-06,2025-05-09,1700.0,703,True
+Uttar Pradesh,prayagraj,Sirsa,Desi,Non-FAQ,11,11,2025-04-25,2025-06-05,1000.0,41,False
+Uttar Pradesh,rampur,Milak,(Red Nanital),FAQ,1,1,2023-11-29,2023-11-29,980.0,0,False
+Uttar Pradesh,rampur,Milak,Local,FAQ,599,599,2023-06-08,2025-06-10,1245.0,733,True
+Uttar Pradesh,rampur,Rampur,Desi,FAQ,698,698,2023-06-06,2025-06-11,1250.0,736,True
+Uttar Pradesh,rampur,Tanda(Rampur),Other,FAQ,18,18,2023-12-13,2025-01-29,620.0,413,False
+Uttar Pradesh,saharanpur,Chutmalpur,Potato,FAQ,534,534,2023-06-07,2025-06-09,1050.0,733,True
+Uttar Pradesh,saharanpur,Deoband,Desi,FAQ,52,52,2023-07-13,2025-03-31,1040.0,627,True
+Uttar Pradesh,saharanpur,Deoband,Other,FAQ,97,97,2023-06-06,2024-04-26,1100.0,325,True
+Uttar Pradesh,saharanpur,Gangoh,Desi,FAQ,568,568,2023-06-06,2025-06-11,1150.0,736,True
+Uttar Pradesh,saharanpur,Rampurmaniharan,Chips,FAQ,1,1,2023-11-21,2023-11-21,1425.0,0,False
+Uttar Pradesh,saharanpur,Rampurmaniharan,Desi,FAQ,308,308,2023-06-11,2025-05-30,1420.5,719,True
+Uttar Pradesh,saharanpur,Rampurmaniharan,Desi,Non-FAQ,35,35,2025-01-25,2025-06-05,1000.0,131,False
+Uttar Pradesh,saharanpur,Rampurmaniharan,Local,FAQ,33,33,2024-01-01,2024-02-22,821.0,52,False
+Uttar Pradesh,saharanpur,Saharanpur,Desi,FAQ,667,667,2023-06-06,2025-06-11,1230.0,736,True
+Uttar Pradesh,saharanpur,Saharanpur,Desi,Non-FAQ,108,108,2025-01-29,2025-06-11,650.0,133,True
+Uttar Pradesh,sambhal,Bhehjoi,Desi,FAQ,2,2,2024-04-04,2024-04-10,910.0,6,False
+Uttar Pradesh,sambhal,Bhehjoi,Desi,Non-FAQ,19,19,2025-02-24,2025-04-06,705.0,41,False
+Uttar Pradesh,sambhal,Bhehjoi,Potato,FAQ,360,360,2023-06-07,2025-05-26,810.0,719,True
+Uttar Pradesh,sambhal,Bhehjoi,Potato,Non-FAQ,37,37,2025-02-25,2025-06-10,705.0,105,False
+Uttar Pradesh,sambhal,Chandausi,Desi,FAQ,243,243,2023-06-06,2024-03-16,975.0,284,True
+Uttar Pradesh,sambhal,Chandausi,Potato,FAQ,398,398,2024-03-17,2025-06-11,1682.5,451,True
+Uttar Pradesh,sambhal,Muradabad,Desi,FAQ,700,700,2023-06-06,2025-06-11,1225.0,736,True
+Uttar Pradesh,sambhal,Sambhal,Desi,FAQ,728,728,2023-06-06,2025-06-11,950.0,736,True
+Uttar Pradesh,shahjahanpur,Jalalabad,Potato,FAQ,172,172,2024-08-09,2025-06-09,860.0,304,True
+Uttar Pradesh,shahjahanpur,Jalalabad,Potato,Non-FAQ,11,11,2025-01-17,2025-01-29,950.0,12,False
+Uttar Pradesh,shahjahanpur,Puwaha,Desi,FAQ,727,727,2023-06-06,2025-06-11,1245.0,736,True
+Uttar Pradesh,shahjahanpur,Puwaha,Desi,Non-FAQ,129,129,2025-02-01,2025-06-11,1025.0,130,True
+Uttar Pradesh,shahjahanpur,Shahjahanpur,Desi,FAQ,453,453,2023-06-08,2025-06-11,1255.0,734,True
+Uttar Pradesh,shahjahanpur,Shahjahanpur,Desi,Non-FAQ,85,85,2025-01-17,2025-06-07,1100.0,141,True
+Uttar Pradesh,shahjahanpur,Tilhar,Desi,FAQ,329,329,2024-07-05,2025-06-11,1725.0,341,True
+Uttar Pradesh,shahjahanpur,Tilhar,Desi,Non-FAQ,124,124,2025-02-01,2025-06-11,1040.0,130,True
+Uttar Pradesh,shahjahanpur,Tilhar,Potato,FAQ,315,315,2023-06-06,2024-11-16,620.0,529,True
+Uttar Pradesh,shravasti,Bhinga,Desi,FAQ,286,286,2024-05-29,2025-06-09,2100.0,376,True
+Uttar Pradesh,shravasti,Bhinga,Desi,Non-FAQ,35,35,2025-01-30,2025-04-24,850.0,84,False
+Uttar Pradesh,shravasti,Bhinga,Potato,FAQ,2,2,2024-05-27,2024-05-28,1850.0,1,False
+Uttar Pradesh,shravasti,Payagpur,Red,FAQ,293,293,2023-06-06,2025-06-06,1200.0,731,True
+Uttar Pradesh,shravasti,Payagpur,Red,Non-FAQ,2,2,2025-05-01,2025-05-23,1100.0,22,False
+Uttar Pradesh,sitapur,Hargaon (Laharpur),Desi,FAQ,13,13,2023-11-02,2024-11-02,1300.0,366,False
+Uttar Pradesh,sitapur,Hargaon (Laharpur),Desi,Non-FAQ,1,1,2025-02-01,2025-02-01,1300.0,0,False
+Uttar Pradesh,sitapur,Hargaon (Laharpur),Local,FAQ,627,627,2023-06-06,2025-06-11,900.0,736,True
+Uttar Pradesh,sitapur,Mehmoodabad,Desi,FAQ,436,436,2023-10-11,2025-06-11,1250.0,609,True
+Uttar Pradesh,sitapur,Mehmoodabad,Potato,FAQ,97,97,2023-06-06,2023-10-11,1165.0,127,True
+Uttar Pradesh,sitapur,Sitapur,Desi,FAQ,654,654,2023-06-06,2025-06-11,1230.0,736,True
+Uttar Pradesh,sitapur,Viswan,Desi,FAQ,591,591,2023-06-06,2025-06-11,1210.0,736,True
+Uttar Pradesh,sonbhadra,Dudhi,Local,FAQ,79,79,2025-03-04,2025-06-10,1500.0,98,True
+Uttar Pradesh,sonbhadra,Dudhi,Other,FAQ,150,150,2023-06-06,2024-03-05,1100.0,273,True
+Uttar Pradesh,sonbhadra,Dudhi,Potato,FAQ,144,144,2024-03-06,2025-03-03,1700.0,362,True
+Uttar Pradesh,sonbhadra,Robertsganj,Badshah,FAQ,557,557,2023-06-06,2025-06-10,1210.0,735,True
+Uttar Pradesh,sonbhadra,Robertsganj,Badshah,Non-FAQ,10,10,2025-01-17,2025-01-28,1235.0,11,False
+Uttar Pradesh,unnao,Bangarmau,Desi,FAQ,655,655,2023-06-06,2025-06-11,1225.0,736,True
+Uttar Pradesh,unnao,Bangarmau,Desi,Non-FAQ,1,1,2025-02-04,2025-02-04,1100.0,0,False
+Uttar Pradesh,unnao,Purwa,Desi,FAQ,688,688,2023-06-06,2025-06-10,1200.0,735,True
+Uttar Pradesh,unnao,Purwa,Desi,Non-FAQ,5,5,2025-02-20,2025-02-24,800.0,4,False
+Uttar Pradesh,unnao,Unnao,Desi,FAQ,676,676,2023-06-06,2025-06-10,1225.0,735,True
+Uttar Pradesh,unnao,Unnao,Desi,Non-FAQ,4,4,2025-02-20,2025-02-23,787.5,3,False
+Uttar Pradesh,varanasi,Varanasi,Badshah,FAQ,198,198,2024-05-09,2025-02-28,2135.0,295,True
+Uttar Pradesh,varanasi,Varanasi(F&V),Badshah,FAQ,313,313,2023-06-07,2025-06-09,1085.0,733,True
+Uttar Pradesh,varanasi,Varanasi(F&V),Badshah,Non-FAQ,1,1,2025-04-21,2025-04-21,1190.0,0,False

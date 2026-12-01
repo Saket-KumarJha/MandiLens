@@ -1,0 +1,40 @@
+algorithm,configuration,n_observations,n_clusters,noise_count,noise_pct,silhouette,davies_bouldin,metric_observations,metric_scope
+K-Means,k=2,2500,2,0,0.0,0.9872872798519394,0.008348948398482145,2500,all sample points
+K-Means,k=3,2500,3,0,0.0,0.9670021353112562,0.06571513935139493,2500,all sample points
+K-Means,k=4,2500,4,0,0.0,0.7883352844714052,0.29045156479956147,2500,all sample points
+K-Means,k=5,2500,5,0,0.0,0.7954058128822021,0.25845600612875186,2500,all sample points
+K-Means,k=6,2500,6,0,0.0,0.6670480662607888,0.336301272254469,2500,all sample points
+K-Means,k=7,2500,7,0,0.0,0.57890548031919,0.3831959290859501,2500,all sample points
+K-Means,k=8,2500,8,0,0.0,0.5913320158829237,0.3312639575572684,2500,all sample points
+K-Means,k=9,2500,9,0,0.0,0.5548161919597252,0.354498936899912,2500,all sample points
+K-Means,k=10,2500,10,0,0.0,0.48315148589107404,0.40137853601257073,2500,all sample points
+DBSCAN,"eps=0.10167, min_samples=5",2500,5,295,11.799999999999999,0.6935226565852644,0.16475352004454163,2205,non-noise points only
+DBSCAN,"eps=0.13399, min_samples=5",2500,6,180,7.199999999999999,0.7089372200826274,0.5581301301798227,2320,non-noise points only
+DBSCAN,"eps=0.20511, min_samples=5",2500,4,87,3.4799999999999995,0.7947050614840253,0.30030061166127,2413,non-noise points only
+DBSCAN,"eps=0.2594, min_samples=5",2500,3,59,2.36,0.8029463289735387,0.13523895579504627,2441,non-noise points only
+DBSCAN,"eps=0.74533, min_samples=5",2500,2,22,0.88,0.8551892603922958,0.11862909631618167,2478,non-noise points only
+DBSCAN,"eps=0.12476, min_samples=10",2500,3,261,10.440000000000001,0.6855423164076239,0.23095442529280427,2239,non-noise points only
+DBSCAN,"eps=0.16285, min_samples=10",2500,3,161,6.4399999999999995,0.7152649767054169,0.4940313052775965,2339,non-noise points only
+DBSCAN,"eps=0.26257, min_samples=10",2500,1,94,3.7600000000000002,,,2406,non-noise points only
+DBSCAN,"eps=0.3463, min_samples=10",2500,1,57,2.2800000000000002,,,2443,non-noise points only
+DBSCAN,"eps=2.4813, min_samples=10",2500,1,22,0.88,,,2478,non-noise points only
+DBSCAN,"eps=0.13861, min_samples=15",2500,3,232,9.28,0.6825856748130986,0.2318755498983436,2268,non-noise points only
+DBSCAN,"eps=0.18346, min_samples=15",2500,3,150,6.0,0.71765168497689,0.5207567072129886,2350,non-noise points only
+DBSCAN,"eps=0.27895, min_samples=15",2500,1,90,3.5999999999999996,,,2410,non-noise points only
+DBSCAN,"eps=0.43572, min_samples=15",2500,1,49,1.96,,,2451,non-noise points only
+DBSCAN,"eps=2.9581, min_samples=15",2500,1,21,0.84,,,2479,non-noise points only
+Agglomerative,"linkage=ward, k=2",2500,2,0,0.0,0.9872872798519394,0.008348948398482145,2500,all sample points
+Agglomerative,"linkage=ward, k=3",2500,3,0,0.0,0.9670021353112562,0.06571513935139493,2500,all sample points
+Agglomerative,"linkage=ward, k=4",2500,4,0,0.0,0.782478113831588,0.29754272425009515,2500,all sample points
+Agglomerative,"linkage=ward, k=5",2500,5,0,0.0,0.7897184109375912,0.2640281764238512,2500,all sample points
+Agglomerative,"linkage=ward, k=6",2500,6,0,0.0,0.5542656795439905,0.3592301428328763,2500,all sample points
+Agglomerative,"linkage=average, k=2",2500,2,0,0.0,0.9872872798519394,0.008348948398482145,2500,all sample points
+Agglomerative,"linkage=average, k=3",2500,3,0,0.0,0.9670021353112562,0.06571513935139493,2500,all sample points
+Agglomerative,"linkage=average, k=4",2500,4,0,0.0,0.9317336445172841,0.08037865880565241,2500,all sample points
+Agglomerative,"linkage=average, k=5",2500,5,0,0.0,0.9080285333627471,0.1530924228638853,2500,all sample points
+Agglomerative,"linkage=average, k=6",2500,6,0,0.0,0.8480850864998283,0.14770177030217788,2500,all sample points
+Agglomerative,"linkage=complete, k=2",2500,2,0,0.0,0.9872872798519394,0.008348948398482145,2500,all sample points
+Agglomerative,"linkage=complete, k=3",2500,3,0,0.0,0.9670021353112562,0.06571513935139493,2500,all sample points
+Agglomerative,"linkage=complete, k=4",2500,4,0,0.0,0.9051770503294485,0.15589013634051552,2500,all sample points
+Agglomerative,"linkage=complete, k=5",2500,5,0,0.0,0.9080285333627471,0.1530924228638853,2500,all sample points
+Agglomerative,"linkage=complete, k=6",2500,6,0,0.0,0.8480850864998283,0.14770177030217788,2500,all sample points

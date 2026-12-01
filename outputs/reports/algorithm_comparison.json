@@ -1,0 +1,59 @@
+{
+  "sample_size": 2500,
+  "sample_source": "deterministic random sample from chronological training partition",
+  "scaling": "StandardScaler fitted on the shared comparison sample",
+  "metrics": "Silhouette (higher is better); Davies-Bouldin (lower is better)",
+  "kmeans_best_internal": {
+    "algorithm": "K-Means",
+    "configuration": "k=2",
+    "n_observations": 2500,
+    "n_clusters": 2,
+    "noise_count": 0,
+    "noise_pct": 0.0,
+    "silhouette": 0.9872872798519394,
+    "davies_bouldin": 0.008348948398482145,
+    "metric_observations": 2500,
+    "metric_scope": "all sample points"
+  },
+  "dbscan_best_internal": {
+    "algorithm": "DBSCAN",
+    "eps": 0.7453286175331265,
+    "min_samples": 5,
+    "n_observations": 2500,
+    "n_clusters": 2,
+    "noise_count": 22,
+    "noise_pct": 0.88,
+    "silhouette": 0.8551892603922958,
+    "davies_bouldin": 0.11862909631618167,
+    "metric_observations": 2478,
+    "metric_scope": "non-noise points only"
+  },
+  "agglomerative_best_internal": {
+    "algorithm": "Agglomerative",
+    "linkage": "ward",
+    "n_clusters_requested": 2,
+    "n_observations": 2500,
+    "n_clusters": 2,
+    "noise_count": 0,
+    "noise_pct": 0.0,
+    "silhouette": 0.9872872798519394,
+    "davies_bouldin": 0.008348948398482145,
+    "metric_observations": 2500,
+    "metric_scope": "all sample points"
+  },
+  "deployment_decision": "K-Means remains the operational model pending temporal validation and prediction-capability review.",
+  "limitations": [
+    "Internal clustering metrics do not prove economic usefulness or temporal stability.",
+    "DBSCAN silhouette and Davies-Bouldin are calculated after excluding noise; noise percentage and metric coverage must be considered together.",
+    "DBSCAN and Agglomerative do not provide a native predict method for unseen future observations.",
+    "Agglomerative and DBSCAN results depend on sample size, distance metric, scaling and hyperparameters.",
+    "The elbow curve applies to K-Means inertia only; inertia decreases as k increases and the elbow can be subjective or absent.",
+    "Elbow is not a valid model-selection method for DBSCAN or Agglomerative clustering."
+  ],
+  "elbow_cautions": [
+    "K-Means inertia is non-increasing as k grows, so lower inertia alone always favours larger k.",
+    "A curve may have no clear elbow; choosing k visually is subjective.",
+    "The elbow depends on scaling, features, outliers and sample composition.",
+    "Use silhouette, Davies-Bouldin, cluster sizes, regime price separation and year-wise stability together."
+  ]
+}

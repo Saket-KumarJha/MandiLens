@@ -1,0 +1,16 @@
+algorithm,linkage,n_clusters_requested,n_observations,n_clusters,noise_count,noise_pct,silhouette,davies_bouldin,metric_observations,metric_scope
+Agglomerative,ward,2,2500,2,0,0.0,0.9872872798519394,0.008348948398482145,2500,all sample points
+Agglomerative,ward,3,2500,3,0,0.0,0.9670021353112562,0.06571513935139493,2500,all sample points
+Agglomerative,ward,4,2500,4,0,0.0,0.782478113831588,0.29754272425009515,2500,all sample points
+Agglomerative,ward,5,2500,5,0,0.0,0.7897184109375912,0.2640281764238512,2500,all sample points
+Agglomerative,ward,6,2500,6,0,0.0,0.5542656795439905,0.3592301428328763,2500,all sample points
+Agglomerative,average,2,2500,2,0,0.0,0.9872872798519394,0.008348948398482145,2500,all sample points
+Agglomerative,average,3,2500,3,0,0.0,0.9670021353112562,0.06571513935139493,2500,all sample points
+Agglomerative,average,4,2500,4,0,0.0,0.9317336445172841,0.08037865880565241,2500,all sample points
+Agglomerative,average,5,2500,5,0,0.0,0.9080285333627471,0.1530924228638853,2500,all sample points
+Agglomerative,average,6,2500,6,0,0.0,0.8480850864998283,0.14770177030217788,2500,all sample points
+Agglomerative,complete,2,2500,2,0,0.0,0.9872872798519394,0.008348948398482145,2500,all sample points
+Agglomerative,complete,3,2500,3,0,0.0,0.9670021353112562,0.06571513935139493,2500,all sample points
+Agglomerative,complete,4,2500,4,0,0.0,0.9051770503294485,0.15589013634051552,2500,all sample points
+Agglomerative,complete,5,2500,5,0,0.0,0.9080285333627471,0.1530924228638853,2500,all sample points
+Agglomerative,complete,6,2500,6,0,0.0,0.8480850864998283,0.14770177030217788,2500,all sample points

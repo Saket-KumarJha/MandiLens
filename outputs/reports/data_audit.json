@@ -1,0 +1,45 @@
+{
+  "selection": {
+    "original_rows": 737392,
+    "potato_rows": 327332,
+    "selected_rows": 155216,
+    "selected_states": [
+      "Uttar Pradesh",
+      "Tamilnadu",
+      "Haryana"
+    ],
+    "excluded_from_potato": 172116,
+    "invalid_dates": 0,
+    "missing_by_column": {
+      "STATE": 0,
+      "District Name": 0,
+      "Market Name": 0,
+      "Commodity": 0,
+      "Variety": 0,
+      "Grade": 0,
+      "Min_Price": 0,
+      "Max_Price": 0,
+      "Modal_Price": 0,
+      "Price Date": 0
+    },
+    "exact_duplicates": 0,
+    "zero_prices": {
+      "Min_Price": 49,
+      "Max_Price": 172,
+      "Modal_Price": 0
+    },
+    "negative_prices": {
+      "Min_Price": 0,
+      "Max_Price": 0,
+      "Modal_Price": 0
+    },
+    "price_order_violations": 173
+  },
+  "cleaning": {
+    "input_rows": 155216,
+    "retained_rows_before_daily_aggregation": 155216,
+    "excluded_invalid_date_or_modal": 0,
+    "daily_series_rows": 155216,
+    "same_day_reports_collapsed": 0
+  }
+}

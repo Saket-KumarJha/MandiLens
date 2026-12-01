@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MandiLens | Potato Price Behaviour</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="app-shell">
+  <aside class="sidebar">
+    <a class="brand" href="#"><span class="brand-mark">🥔</span><span><b>MandiLens</b><small>PRICE INTELLIGENCE</small></span></a>
+    <div class="side-label">WORKSPACE</div>
+    <nav class="nav-menu">
+      <button class="nav-link active" data-page="overview"><span>▦</span> Overview</button>
+      <button class="nav-link" data-page="market"><span>⌖</span> Mandi explorer</button>
+      <button class="nav-link" data-page="outcomes"><span>↗</span> Sell vs. wait</button>
+      <button class="nav-link" data-page="evaluation"><span>◫</span> Model evaluation</button>
+      <button class="nav-link" data-page="methodology"><span>☷</span> Methodology</button>
+    </nav>
+    <div class="sidebar-bottom">
+      <div class="status-dot"></div><span>Local ML engine</span>
+      <small>SIH 2026 · SIH26132</small>
+    </div>
+  </aside>
+
+  <main class="main-content">
+    <header class="topbar">
+      <div><div class="eyebrow">SMART INDIA HACKATHON 2026</div><div class="top-title">Farmer Market Decision Support</div></div>
+      <div class="top-right"><span class="live-pill"><i></i> MODEL CONNECTED</span><span class="avatar">ML</span></div>
+    </header>
+
+    <section class="page active" id="page-overview">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="hero-tag">POTATO · PRICE BEHAVIOUR DISCOVERY</div>
+          <h1>See the pattern.<br><em>Understand the market.</em></h1>
+          <p>Explore historical mandi prices, discover price behaviour regimes and review what happened after similar market conditions.</p>
+          <button class="primary-btn" data-goto="market">Explore a mandi <span>→</span></button>
+        </div>
+        <div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="potato-emoji">🥔</div><div class="art-caption">DATA-DRIVEN<br>MARKET INSIGHTS</div></div>
+      </div>
+      <div class="section-heading"><div><div class="eyebrow green">PROJECT SNAPSHOT</div><h2>Market intelligence at a glance</h2></div><span class="muted" id="source-date">Loading dataset…</span></div>
+      <div class="metric-grid">
+        <article class="metric"><span class="metric-icon green-bg">▤</span><label>Potato observations</label><strong id="metric-observations">—</strong><small>Feature-ready records</small></article>
+        <article class="metric"><span class="metric-icon blue-bg">⌖</span><label>Mandi series</label><strong id="metric-mandis">—</strong><small>Market / variety / grade</small></article>
+        <article class="metric"><span class="metric-icon amber-bg">✓</span><label>Coverage eligible</label><strong id="metric-eligible">—</strong><small>Meets initial coverage rule</small></article>
+        <article class="metric"><span class="metric-icon purple-bg">◉</span><label>Discovered regimes</label><strong id="metric-regimes">—</strong><small>Unsupervised K-Means</small></article>
+      </div>
+      <div class="content-grid two-col">
+        <article class="panel">
+          <div class="panel-head"><div><div class="eyebrow green">THE PROBLEM</div><h3>Why MandiLens?</h3></div><span class="panel-symbol">✳</span></div>
+          <p class="body-copy">Farmers may sell immediately after harvest because they cannot easily judge whether the current mandi price is relatively low, typical or high for that market. MandiLens turns historical price observations into interpretable behaviour groups.</p>
+          <div class="feature-row"><span>01</span><div><b>Discover regimes</b><small>Group similar price-behaviour patterns without predefined labels.</small></div></div>
+          <div class="feature-row"><span>02</span><div><b>Compare market history</b><small>Review regime separation and behaviour across years.</small></div></div>
+          <div class="feature-row"><span>03</span><div><b>Study later outcomes</b><small>Compare historical prices after selected waiting horizons.</small></div></div>
+        </article>
+        <article class="panel">
+          <div class="panel-head"><div><div class="eyebrow green">MODEL PROFILE</div><h3>Unsupervised learning</h3></div><span class="model-badge">K-MEANS</span></div>
+          <div class="model-stat"><span>Selected clusters</span><b id="model-k">—</b></div>
+          <div class="model-stat"><span>Holdout silhouette</span><b id="model-silhouette">—</b></div>
+          <div class="model-stat"><span>Training cutoff</span><b id="model-cutoff">—</b></div>
+          <div class="notice warning" id="freshness-warning">Checking dataset freshness…</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="page" id="page-market">
+      <div class="page-intro"><div class="eyebrow green">MARKET ANALYSIS</div><h1>Mandi explorer</h1><p>Choose a market combination to inspect its latest available observation and discovered behaviour.</p></div>
+      <article class="panel filter-panel">
+        <div class="panel-head"><div><h3>Select market details</h3><p class="muted">All filters are populated from the project dataset.</p></div><span class="filter-icon">⌖</span></div>
+        <div class="filter-grid">
+          <label>State<select id="state-select"></select></label>
+          <label>District<select id="district-select"></select></label>
+          <label>Mandi / Market<select id="market-select"></select></label>
+          <label>Variety<select id="variety-select"></select></label>
+          <label>Grade<select id="grade-select"></select></label>
+          <button class="primary-btn search-btn" id="load-market">Analyse market <span>→</span></button>
+        </div>
+      </article>
+      <div id="market-results" class="hidden">
+        <div class="section-heading"><div><div class="eyebrow green">LATEST AVAILABLE OBSERVATION</div><h2 id="selected-market-title">Selected mandi</h2></div><span id="observation-date" class="date-chip"></span></div>
+        <div class="metric-grid three">
+          <article class="metric"><label>Latest modal price</label><strong id="latest-price">—</strong><small>Dataset price unit (verify source)</small></article>
+          <article class="metric"><label>Discovered behaviour</label><strong class="regime-value" id="latest-regime">—</strong><small>Predicted by saved K-Means model</small></article>
+          <article class="metric"><label>Observation age</label><strong id="data-age">—</strong><small>Relative to today's date</small></article>
+        </div>
+        <div id="market-freshness" class="notice warning"></div>
+        <div class="content-grid two-col">
+          <article class="panel chart-panel"><div class="panel-head"><div><div class="eyebrow green">PRICE TREND</div><h3>Recent modal price</h3></div></div><canvas id="price-chart"></canvas></article>
+          <article class="panel chart-panel"><div class="panel-head"><div><div class="eyebrow green">REGIME HISTORY</div><h3>Historical observations</h3></div></div><canvas id="regime-chart"></canvas></article>
+        </div>
+      </div>
+      <div id="market-empty" class="empty-state"><span>⌖</span><b>Choose a mandi to begin</b><p>Your market-level insights will appear here.</p></div>
+    </section>
+
+    <section class="page" id="page-outcomes">
+      <div class="page-intro"><div class="eyebrow green">HISTORICAL COMPARISON</div><h1>Sell now vs. wait</h1><p>Review later observed prices after historical observations from the selected market.</p></div>
+      <article class="panel">
+        <div class="panel-head"><div><h3>Outcome filters</h3><p class="muted">Use the same mandi filters from the Mandi explorer.</p></div></div>
+        <div class="filter-grid compact">
+          <label>Historical regime<select id="outcome-regime"><option value="">All regimes</option><option>Relatively low-price behaviour</option><option>Relatively high-price behaviour</option></select></label>
+          <label>Waiting horizon<select id="outcome-horizon"><option value="">All horizons</option><option value="7">7 days</option><option value="15">15 days</option><option value="30">30 days</option><option value="60">60 days</option></select></label>
+          <button class="primary-btn search-btn" id="load-outcomes">Show outcomes <span>→</span></button>
+        </div>
+      </article>
+      <div id="outcome-results" class="hidden">
+        <div id="outcome-metrics" class="metric-grid four"></div>
+        <article class="panel chart-panel"><div class="panel-head"><div><div class="eyebrow green">OBSERVED OUTCOMES</div><h3>Historical gross price changes</h3></div></div><canvas id="outcome-chart"></canvas></article>
+        <article class="panel table-panel"><div class="panel-head"><h3>Sample matched observations</h3><span class="muted">Up to 250 records</span></div><div class="table-wrap"><table><thead><tr><th>Sale date</th><th>Sale price</th><th>Later date</th><th>Later price</th><th>Change</th><th>Outcome</th></tr></thead><tbody id="outcome-table"></tbody></table></div></article>
+      </div>
+      <div class="notice warning always-note">Historical gross price comparison only. Storage costs, quality loss, transport, labour and other costs are not included. This is not a guaranteed sell/hold recommendation.</div>
+    </section>
+
+    <section class="page" id="page-evaluation">
+      <div class="page-intro"><div class="eyebrow green">MODEL PERFORMANCE</div><h1>Model evaluation</h1><p>Compare K-Means, DBSCAN and Agglomerative clustering using Silhouette and Davies–Bouldin metrics, alongside cluster balance and regime validation.</p></div>
+      <div class="metric-grid three">
+        <article class="metric"><label>Operational model</label><strong id="eval-k">K-Means</strong><small>Retained for current-regime inference</small></article>
+        <article class="metric"><label>Holdout silhouette</label><strong id="eval-silhouette">—</strong><small>Chronological evaluation</small></article>
+        <article class="metric"><label>Training cutoff</label><strong id="eval-cutoff">—</strong><small>Latest training date</small></article>
+      </div>
+      <div class="content-grid two-col">
+        <article class="panel chart-panel"><div class="panel-head"><div><div class="eyebrow green">K-MEANS DIAGNOSTIC</div><h3>Elbow / inertia curve</h3></div></div><canvas id="candidate-chart"></canvas></article>
+        <article class="panel chart-panel"><div class="panel-head"><div><div class="eyebrow green">REGIME SEPARATION</div><h3>Median realised price</h3></div></div><canvas id="separation-chart"></canvas></article>
+      </div>
+      <article class="panel elbow-explainer">
+        <div class="eyebrow green">HOW TO READ THE ELBOW METHOD</div>
+        <h3>Elbow is a K-Means diagnostic, not a universal clustering selector</h3>
+        <ul class="clean-list">
+          <li>Inertia always decreases or stays the same as K increases, so a lower value alone does not mean a better model.</li>
+          <li>The curve may not have a clear elbow; choosing the bend can be subjective.</li>
+          <li>The curve is sensitive to scaling, selected features, outliers and the sample used.</li>
+          <li>Elbow applies to K-Means inertia. It is not a selection method for DBSCAN or Agglomerative clustering.</li>
+          <li>Choose a useful regime solution by considering Silhouette, Davies–Bouldin, cluster balance, noise coverage, realised-price separation and year-wise stability together.</li>
+        </ul>
+      </article>
+      <div class="section-heading"><div><div class="eyebrow green">SIDE-BY-SIDE MODEL RESULTS</div><h2>Each algorithm, evaluated separately</h2></div><span class="muted">Same scaled sample · same feature set</span></div>
+      <div class="algorithm-cards">
+        <article class="panel algorithm-card"><div class="algorithm-title"><div><span class="algorithm-kicker">CENTROID-BASED</span><h3>K-Means</h3></div><span class="algorithm-mark">01</span></div><p class="muted">Partitions observations around cluster centroids. K is tested across candidate values.</p><div class="algorithm-stats"><div><small>Best silhouette</small><b id="km-sil">—</b></div><div><small>Davies–Bouldin</small><b id="km-dbi">—</b></div><div><small>Clusters</small><b id="km-clusters">—</b></div><div><small>Noise</small><b id="km-noise">—</b></div></div><div class="algorithm-best" id="km-best-config">Best configuration: —</div><div class="table-wrap"><table><thead><tr><th>Configuration</th><th>Clusters</th><th>Silhouette</th><th>DB Index</th></tr></thead><tbody id="kmeans-detail-table"></tbody></table></div></article>
+        <article class="panel algorithm-card"><div class="algorithm-title"><div><span class="algorithm-kicker">DENSITY-BASED</span><h3>DBSCAN</h3></div><span class="algorithm-mark">02</span></div><p class="muted">Finds dense regions and marks isolated observations as noise. Results depend on eps and min_samples.</p><div class="algorithm-stats"><div><small>Best silhouette*</small><b id="db-sil">—</b></div><div><small>Davies–Bouldin*</small><b id="db-dbi">—</b></div><div><small>Clusters</small><b id="db-clusters">—</b></div><div><small>Noise points</small><b id="db-noise">—</b></div></div><div class="algorithm-best" id="db-best-config">Best configuration: —</div><div class="table-wrap"><table><thead><tr><th>Configuration</th><th>Clusters</th><th>Noise %</th><th>Silhouette</th><th>DB Index</th></tr></thead><tbody id="dbscan-detail-table"></tbody></table></div><small class="muted">*Scores exclude noise points. Interpret together with noise percentage and metric coverage.</small></article>
+        <article class="panel algorithm-card"><div class="algorithm-title"><div><span class="algorithm-kicker">HIERARCHICAL</span><h3>Agglomerative</h3></div><span class="algorithm-mark">03</span></div><p class="muted">Builds a hierarchy by repeatedly merging clusters. Results depend on linkage and cluster count.</p><div class="algorithm-stats"><div><small>Best silhouette</small><b id="agg-sil">—</b></div><div><small>Davies–Bouldin</small><b id="agg-dbi">—</b></div><div><small>Clusters</small><b id="agg-clusters">—</b></div><div><small>Noise</small><b id="agg-noise">—</b></div></div><div class="algorithm-best" id="agg-best-config">Best configuration: —</div><div class="table-wrap"><table><thead><tr><th>Configuration</th><th>Clusters</th><th>Silhouette</th><th>DB Index</th></tr></thead><tbody id="agg-detail-table"></tbody></table></div></article>
+      </div>
+      <div class="content-grid two-col"><article class="panel chart-panel"><div class="panel-head"><div><div class="eyebrow green">HIGHER IS BETTER</div><h3>Best Silhouette by algorithm</h3></div></div><canvas id="algorithm-silhouette-chart"></canvas></article><article class="panel chart-panel"><div class="panel-head"><div><div class="eyebrow green">LOWER IS BETTER</div><h3>Best Davies–Bouldin by algorithm</h3></div></div><canvas id="algorithm-dbi-chart"></canvas></article></div>
+      <article class="panel table-panel"><div class="panel-head"><h3>Full parameter search results</h3><span class="muted">Every tested configuration</span></div><div class="table-wrap"><table><thead><tr><th>Algorithm</th><th>Configuration</th><th>Clusters</th><th>Noise %</th><th>Silhouette ↑</th><th>Davies–Bouldin ↓</th></tr></thead><tbody id="algorithm-metrics-table"></tbody></table></div><p class="muted" id="algorithm-notes">—</p></article>
+      <div class="content-grid two-col">
+        <article class="panel table-panel"><div class="panel-head"><h3>Cluster balance</h3><span class="muted">Share of observations</span></div><div class="table-wrap"><table><thead><tr><th>Discovered regime</th><th>Observations</th><th>Share</th></tr></thead><tbody id="cluster-balance-table"></tbody></table></div></article>
+        <article class="panel table-panel"><div class="panel-head"><h3>Year-wise regime stability</h3><span class="muted">Descriptive diagnostics</span></div><div class="table-wrap"><table><thead><tr><th>Year</th><th>Regime</th><th>Share</th><th>Median price</th><th>Change vs prior year</th></tr></thead><tbody id="year-stability-table"></tbody></table></div></article>
+      </div>
+      <article class="panel table-panel"><div class="panel-head"><h3>Monthly average price baseline</h3><span class="muted">Compared with previous completed month</span></div><div class="table-wrap"><table><thead><tr><th>Baseline band</th><th>Observations</th><th>Median price</th><th>Mean price</th></tr></thead><tbody id="baseline-table"></tbody></table></div></article>
+      <div class="notice warning">Important validation note: the current K=2 solution is highly imbalanced. Year-wise shares and median-price changes are descriptive checks, not proof of cluster invariance. A high silhouette score alone does not establish farmer usefulness.</div>
+    </section>
+
+    <section class="page" id="page-methodology">
+      <div class="page-intro"><div class="eyebrow green">TRANSPARENCY</div><h1>Data & methodology</h1><p>Understand how the current model and dashboard are constructed.</p></div>
+      <div class="content-grid two-col">
+        <article class="panel"><h3>Dataset scope</h3><div class="model-stat"><span>Commodity</span><b>Potato</b></div><div class="model-stat"><span>States</span><b>3</b></div><div class="model-stat"><span>Source period</span><b id="method-period">—</b></div><div class="model-stat"><span>Algorithms evaluated</span><b>K-Means, DBSCAN, Agglomerative</b></div></article>
+        <article class="panel"><h3>Engineered features</h3><ul class="clean-list"><li>Price vs previous 7-observation mean</li><li>Price vs previous 30-observation mean</li><li>One-observation percentage return</li><li>Seven-observation momentum</li><li>7- and 30-observation rolling volatility</li><li>Intraday min-to-max spread</li></ul></article>
+        <article class="panel"><h3>Modelling workflow</h3><ol class="clean-list numbered"><li>Prepare Potato market series.</li><li>Build lagged features per mandi / variety / grade.</li><li>Use chronological 80/20 split.</li><li>Scale features and benchmark K-Means, DBSCAN and Agglomerative on the same training sample.</li><li>Compare Silhouette and Davies–Bouldin; inspect DBSCAN noise coverage and K-Means inertia elbow limitations.</li><li>Assign descriptive regime labels.</li></ol></article>
+        <article class="panel"><h3>Important limitations</h3><ul class="clean-list"><li>Dataset is historical, not a live feed.</li><li>Mandi reporting date is not a farmer's harvest date.</li><li>Regime labels are descriptive, not forecasts.</li><li>Historical outcomes are observational.</li><li>Storage, transport and quality-loss costs are unavailable.</li></ul></article>
+      </div>
+    </section>
+    <footer>MANDILENS · SMART INDIA HACKATHON 2026 · SIH26132 <span>Historical analysis · Not a price forecast</span></footer>
+  </main>
+</div>
+<div id="toast" class="toast"></div>
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

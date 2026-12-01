@@ -1,0 +1,36 @@
+PROJECT VALIDATION NOTE
+=======================
+
+Selected commodity: Potato
+Selected states: Uttar Pradesh, Tamilnadu, Haryana
+Selected source rows: 155,216
+Feature-ready observations: 149,235
+Mandi/variety/grade series: 628
+Coverage-eligible series (>=40 obs and >=90-day span): 396
+Latest source observation: 2025-06-11
+Model training cutoff: 2025-01-16
+Chronological holdout observations: 40,118
+Selected K: 2
+Chronological holdout silhouette: 0.8457
+
+Cluster counts:
+regime
+Relatively low-price behaviour     148419
+Relatively high-price behaviour       816
+
+Regime price separation:
+                         regime  observations  median_price  mean_price    q25    q75
+Relatively high-price behaviour           816        4600.0 4706.846814 4400.0 5000.0
+ Relatively low-price behaviour        148419        1400.0 2060.278381 1000.0 2350.0
+
+IMPORTANT INTERPRETATION:
+The selected two-cluster solution is highly imbalanced. One discovered regime contains only a small fraction of the observations. The silhouette score alone does not establish that these clusters are farmer-useful regimes. This should be investigated further, for example by checking feature profiles, state/mandi composition, and per-market behaviour before making a public-facing recommendation. The current labels are descriptive only.
+
+DATA FRESHNESS:
+The supplied dataset ends on 2025-06-11. It is stale relative to the current date and must not be represented as live mandi data. The dashboard is designed to warn when observations are older than 14 days.
+
+SELLING OUTCOMES:
+Historical outcomes are gross modal-price comparisons only. Matching uses the first later reported observation at/after the requested horizon, within a 3-calendar-day tolerance. Storage, transport, quality loss and other costs are not supplied, so net profit cannot be estimated. Historical outcomes do not guarantee future prices.
+
+DATA QUALITY:
+No missing values or exact duplicate rows were found in the selected 155,216 rows. No invalid dates under MM/DD/YYYY parsing. Zero minimum prices: 49; zero maximum prices: 172; zero modal prices: 0. Price-order violations: 173. These anomalies are audited and retained rather than silently removed.
